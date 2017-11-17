@@ -91,6 +91,11 @@ Pas 2: Navigam in folderul de instalare `conda` folosind comanda `cd` urmata de 
 Pas 3: In folderul curent se ruleaza comanda `conda install -c conda-forge pyautogui`
 ![pas 1](https://github.com/codettero/Pythonas/blob/master/wiki_stuff/Pyautogui_linux_3.png)
 
+*Observatie:* Pentru a verifica instalarea modulului pyautogui, introduceti intr-o celula urmatoarea secventa de cod:
+`import pyautogui
+pyautogui.moveTo(500,500)`
+Daca nu apare nici o eroare, totul este in regula. Vom invata imediat ce face aceasta comanda, daca nu v-ati dat deja seama :)
+
 ### 2.2 pyautogui pentru Windows:
 
 Pas 1: Se deschide **Anaconda Prompt**
@@ -98,3 +103,8 @@ Pas 1: Se deschide **Anaconda Prompt**
 
 Pas 2: Se ruleaza comanda `conda install -c conda-forge pyautogui`
 ![pas 2](https://github.com/codettero/Pythonas/blob/master/wiki_stuff/Pyautogui_windows_2.png)
+
+*Observatie:* Pentru a verifica instalarea modulului pyautogui, introduceti intr-o celula urmatoarea secventa de cod:
+`import pyautogui
+pyautogui.moveTo(500,500)`
+Daca nu apare nici o eroare, totul este in regula. Vom invata imediat ce face aceasta comanda, daca nu v-ati dat deja seama :)
