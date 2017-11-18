@@ -91,7 +91,7 @@ Pas 2: Navigam in folderul de instalare `conda` folosind comanda `cd` urmata de 
 Pas 3: In folderul curent se ruleaza comanda `conda install -c conda-forge pyautogui`
 ![pas 1](https://github.com/codettero/Py-Codette/blob/master/wiki_stuff/Pyautogui_linux_3.png)
 
-*Observatie:* Pentru a verifica instalarea modulului pyautogui, introduceti intr-o celula urmatoarea secventa de cod:
+*Observatie:* Pentru a verifica instalarea modulului pyautogui, introduceti intr-o celula in Jupyter Notebook urmatoarea secventa de cod:
 
     import pyautogui
     
@@ -107,7 +107,7 @@ Pas 1: Se deschide **Anaconda Prompt**
 Pas 2: Se ruleaza comanda `conda install -c conda-forge pyautogui`
 ![pas 2](https://github.com/codettero/Py-Codette/blob/master/wiki_stuff/Pyautogui_windows_2.png)
 
-*Observatie:* Pentru a verifica instalarea modulului pyautogui, introduceti intr-o celula urmatoarea secventa de cod:
+*Observatie:* Pentru a verifica instalarea modulului pyautogui, introduceti intr-o celula in Jupyter Notebook urmatoarea secventa de cod:
 
     import pyautogui
     
