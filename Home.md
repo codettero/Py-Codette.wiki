@@ -129,16 +129,22 @@ Daca nu apare nici o eroare la rulare, totul este in regula. Vom invata imediat 
 ### 3.1 Pycharm pentru Linux
 
 Pas 1: Dam comanda urmatoare: `sudo add-apt-repository ppa:mystic-mirage/pycharm` . (Output-ul comenzii poate fi diferit in functie de acualitatea sistemului de operare)
+![pas 1](https://github.com/codettero/Py-Codette/blob/master/wiki_stuff/PycharmLinux1.png)
 
 Pas 2: Dam comenzile urmatoare: `sudo apt update` si `sudo apt install pycharm-community`
+![pas 2](https://github.com/codettero/Py-Codette/blob/master/wiki_stuff/PycharmLinux2.png)
 
 Pas 3: Se deschide Pycharm dand comanda `pycharm-community`
+![pas 3](https://github.com/codettero/Py-Codette/blob/master/wiki_stuff/PycharmLinux3.png)
 
 Pas 4: Se alege interpretorul python 2.7 atunci cand cream un proiect nou:
+![pas 4](https://github.com/codettero/Py-Codette/blob/master/wiki_stuff/PycharmLinux4.png)
 
 Pas 5: Se adauga un nou fisier python la proiectul nou creat:
+![pas 5](https://github.com/codettero/Py-Codette/blob/master/wiki_stuff/PycharmLinux5.png)
 
 Pas 6: Hello Python!
+![pas 6](https://github.com/codettero/Py-Codette/blob/master/wiki_stuff/PycharmLinux6.png)
 
 ### 3.2 Pycharm pentru Windows
 
