@@ -158,7 +158,7 @@ Pas 6: La prima rulare, se alege "Do not import settings", daca nu ati mai avut 
 
 Pas 7: Se creeaza un proiect, iar in folderul proiectului se adauga un nou fisier Python: 
 
-![pas 7](https://github.com/codettero/Py-Codette/blob/master/wiki_stuff/PycharmWindows7.JPG)
+![pas 7](https://github.com/codettero/Py-Codette/blob/master/wiki_stuff/PycharmWindows7.jpg)
 
 Pas 8: Hello, Python! -- daca exista erori la rulare, vezi [4.2](#42-pycharm-pentru-windows):
 
