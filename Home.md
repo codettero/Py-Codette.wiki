@@ -133,28 +133,28 @@ Daca nu apare nici o eroare la rulare, totul este in regula. Vom invata imediat 
 Link-ul de instalare se gaseste [aici](https://www.jetbrains.com/pycharm/download/download-thanks.html?platform=windows&code=PCC).
 
 Pas 1: Lansam executabilul:
-![pas 1](https://github.com/codettero/Py-Codette/blob/master/wiki_stuff/PycharmWindows1)
+![pas 1](https://github.com/codettero/Py-Codette/blob/master/wiki_stuff/PycharmWindows1.JPG)
 
 Pas 2: Next next next.... (optional, se alege un folder de instalare altul decat cel default):
-![pas 2](https://github.com/codettero/Py-Codette/blob/master/wiki_stuff/PycharmWindows2)
+![pas 2](https://github.com/codettero/Py-Codette/blob/master/wiki_stuff/PycharmWindows2.JPG)
 
 Pas 3: Se alege tipul de launcher potrivit in comformitate cu arhitectura procesorului:
-![pas 3](https://github.com/codettero/Py-Codette/blob/master/wiki_stuff/PycharmWindows3)
+![pas 3](https://github.com/codettero/Py-Codette/blob/master/wiki_stuff/PycharmWindows3.JPG)
 
 Pas 4: Install..:
-![pas 4](https://github.com/codettero/Py-Codette/blob/master/wiki_stuff/PycharmWindows4)
+![pas 4](https://github.com/codettero/Py-Codette/blob/master/wiki_stuff/PycharmWindows4.JPG)
 
 Pas 5: Finish: 
-![pas 5](https://github.com/codettero/Py-Codette/blob/master/wiki_stuff/PycharmWindows5)
+![pas 5](https://github.com/codettero/Py-Codette/blob/master/wiki_stuff/PycharmWindows5.JPG)
 
 Pas 6: La prima rulare, se alege "Do not import settings", daca nu ati mai avut PyCharm instalat:
-![pas 6](https://github.com/codettero/Py-Codette/blob/master/wiki_stuff/PycharmWindows6)
+![pas 6](https://github.com/codettero/Py-Codette/blob/master/wiki_stuff/PycharmWindows6.JPG)
 
 Pas 7: Se creeaza un proiect, iar in folderul proiectului se adauga un nou fisier Python: 
-![pas 7](https://github.com/codettero/Py-Codette/blob/master/wiki_stuff/PycharmWindows7)
+![pas 7](https://github.com/codettero/Py-Codette/blob/master/wiki_stuff/PycharmWindows7.JPG)
 
 Pas 8: Hello, Python! -- daca exista erori la rulare, vezi [4.2](#42-pycharm-pentru-windows):
-![pas 8](https://github.com/codettero/Py-Codette/blob/master/wiki_stuff/PycharmWindows8)
+![pas 8](https://github.com/codettero/Py-Codette/blob/master/wiki_stuff/PycharmWindows8.JPG)
 
 ## 4. Instalare Python 2
 
@@ -165,13 +165,13 @@ Pas 8: Hello, Python! -- daca exista erori la rulare, vezi [4.2](#42-pycharm-pen
 Link-ul de instalare se gaseste [aici](https://www.python.org/downloads/).
 
 Pas 1: Se alege ultima versiune de Python 2:
-![pas 1](https://github.com/codettero/Py-Codette/blob/master/wiki_stuff/Python2Windows1)
+![pas 1](https://github.com/codettero/Py-Codette/blob/master/wiki_stuff/Python2Windows1.JPG)
 
 Pas 2: Se instaleaza "For all Users". Optional, se alege un folder de instalare in afara de cel default:
-![pas 2](https://github.com/codettero/Py-Codette/blob/master/wiki_stuff/Python2Windows2)
+![pas 2](https://github.com/codettero/Py-Codette/blob/master/wiki_stuff/Python2Windows2.JPG)
 
 Pas 3: Next next next....
-![pas 3](https://github.com/codettero/Py-Codette/blob/master/wiki_stuff/Python2Windows3)
+![pas 3](https://github.com/codettero/Py-Codette/blob/master/wiki_stuff/Python2Windows3.JPG)
 
 Pas 4: Finish :)
 
