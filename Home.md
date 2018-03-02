@@ -16,7 +16,10 @@ In cardul workshop-urilor de Python organizate de Codette, vom lucra cu anumite 
     * [Windows](#32-pycharm-pentru-windows)
 4. [Instalare Python 2](#4-instalare-python-2)
     * [Linux](#41-python-2-pentru-linux)
-    * [Windows](#42-pycharm-pentru-windows)
+    * [Windows](#42-python-2-pentru-windows)
+5. [Instalare PyQt4](#4-instalare-pyqt4)
+    * [Linux](#51-pyqt4-pentru-linux)
+    * [Windows](#52-pyqt4-pentru-windows)
 
 ## 1. Instalare pachet Anaconda
 
@@ -147,6 +150,32 @@ Pas 8: Hello, Python! -- daca exista erori la rulare, vezi [4.2](#42-pycharm-pen
 
 ## 4. Instalare Python 2
 
-### 3.1 Python 2 pentru Linux
+### 4.1 Python 2 pentru Linux
 
-### 3.2 Python 2 pentru Windows
+### 4.2 Python 2 pentru Windows
+
+Link-ul de instalare se gaseste [aici](https://www.python.org/downloads/).
+
+Pas 1: Se alege ultima versiune de Python 2:
+
+Pas 2: Se instaleaza "For all Users". Optional, se alege un folder de instalare in afara de cel default:
+
+Pas 3: Next next next....
+
+Pas 4: Finish :)
+
+## 5. Instalare PyQt4
+
+### 4.1 PyQt4 pentru Linux
+
+### 4.2 PyQt4 pentru Windows
+
+Link-ul de instalare se gaseste [aici](https://sourceforge.net/projects/pyqt/files/).
+
+Pas 1: Lansam executabilul:
+
+Pas 2: Next, I agree, next.... (optional, se alege un folder de instalare altul decat cel default):
+
+Pas 3: Asteptam...
+
+Pas 4: Done!
