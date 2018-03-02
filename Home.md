@@ -128,6 +128,18 @@ Daca nu apare nici o eroare la rulare, totul este in regula. Vom invata imediat 
 
 ### 3.1 Pycharm pentru Linux
 
+Pas 1: Dam comanda urmatoare: `sudo add-apt-repository ppa:mystic-mirage/pycharm` . (Output-ul comenzii poate fi diferit in functie de acualitatea sistemului de operare)
+
+Pas 2: Dam comenzile urmatoare: `sudo apt update` si `sudo apt install pycharm-community`
+
+Pas 3: Se deschide Pycharm dand comanda `pycharm-community`
+
+Pas 4: Se alege interpretorul python 2.7 atunci cand cream un proiect nou:
+
+Pas 5: Se adauga un nou fisier python la proiectul nou creat:
+
+Pas 6: Hello Python!
+
 ### 3.2 Pycharm pentru Windows
 
 Link-ul de instalare se gaseste [aici](https://www.jetbrains.com/pycharm/download/download-thanks.html?platform=windows&code=PCC).
@@ -167,6 +179,8 @@ Pas 8: Hello, Python! -- daca exista erori la rulare, vezi [4.2](#42-pycharm-pen
 ## 4. Instalare Python 2
 
 ### 4.1 Python 2 pentru Linux
+
+In mod normal, python 2 este instalat by default pe Linux. Daca nu se poate rula comanda de la pasul 3.1.6, se executa urmatoarele comenzi: 
 
 ### 4.2 Python 2 pentru Windows
 
