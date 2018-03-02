@@ -17,7 +17,7 @@ In cardul workshop-urilor de Python organizate de Codette, vom lucra cu anumite 
 4. [Instalare Python 2](#4-instalare-python-2)
     * [Linux](#41-python-2-pentru-linux)
     * [Windows](#42-python-2-pentru-windows)
-5. [Instalare PyQt4](#4-instalare-pyqt4)
+5. [Instalare PyQt4](#5-instalare-pyqt4)
     * [Linux](#51-pyqt4-pentru-linux)
     * [Windows](#52-pyqt4-pentru-windows)
 
