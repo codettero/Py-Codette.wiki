@@ -6,8 +6,8 @@
 In cardul workshop-urilor de Python organizate de Codette, vom lucra cu anumite programe si tool-uri precum **Anaconda** sau **pyautogui**. Deoarece instalarea acestora nu este un proces intocmai fun si error-free ne-am gandit ca ar fi mult mai eficient ca voi, participantele, sa veniti direct cu laptop-urile pregatite de workshop, in loc sa pierdem timp si rabdare la inceputul zilei.
 
 1. [Instalare pachet Anaconda](#1-instalare-pachet-anaconda)
-  * [Linux](#11-anaconda-pentru-linux)
-  * [Windows](#12-anaconda-pentru-windows)
+    * [Linux](#11-anaconda-pentru-linux)
+    * [Windows](#12-anaconda-pentru-windows)
 2. [Instalare modul pyautogui](#2-instalare-modul-pyautogui)
   * [Linux](#21-pyautogui-pentru-linux)
   * [Windows](#22-pyautogui-pentru-windows)
