@@ -135,7 +135,6 @@ Pas 2: Dam comenzile urmatoare: `sudo apt update` si `sudo apt install pycharm-c
 ![pas 2](https://github.com/codettero/Py-Codette/blob/master/wiki_stuff/PycharmLinux2.png)
 
 Pas 3: Se deschide Pycharm dand comanda `pycharm-community`
-![pas 3](https://github.com/codettero/Py-Codette/blob/master/wiki_stuff/PycharmLinux3.png)
 
 Pas 4: Se alege interpretorul python 2.7 atunci cand cream un proiect nou:
 ![pas 4](https://github.com/codettero/Py-Codette/blob/master/wiki_stuff/PycharmLinux4.png)
