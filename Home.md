@@ -6,11 +6,17 @@
 In cardul workshop-urilor de Python organizate de Codette, vom lucra cu anumite programe si tool-uri precum **Anaconda** sau **pyautogui**. Deoarece instalarea acestora nu este un proces intocmai fun si error-free ne-am gandit ca ar fi mult mai eficient ca voi, participantele, sa veniti direct cu laptop-urile pregatite de workshop, in loc sa pierdem timp si rabdare la inceputul zilei.
 
 1. [Instalare pachet Anaconda](#1-instalare-pachet-anaconda)
-    1.1 [Linux](#11-anaconda-pentru-linux)
-    1.2 [Windows](#12-anaconda-pentru-windows)
+    * [Linux](#11-anaconda-pentru-linux)
+    * [Windows](#12-anaconda-pentru-windows)
 2. [Instalare modul pyautogui](#2-instalare-modul-pyautogui)
-    2.1 [Linux](#21-pyautogui-pentru-linux)
-    2.2 [Windows](#22-pyautogui-pentru-windows)
+    * [Linux](#21-pyautogui-pentru-linux)
+    * [Windows](#22-pyautogui-pentru-windows)
+3. [Instalare PyCharm](#3-instalare-pycharm)
+    * [Linux](#31-pycharm-pentru-linux)
+    * [Windows](#32-pycharm-pentru-windows)
+4. [Instalare Python 2](#4-instalare-python-2)
+    * [Linux](#41-python-2-pentru-linux)
+    * [Windows](#42-pycharm-pentru-windows)
 
 ## 1. Instalare pachet Anaconda
 
@@ -114,3 +120,33 @@ Pas 2: Se ruleaza comanda `conda install -c conda-forge pyautogui`
     pyautogui.moveTo(500,500)
 
 Daca nu apare nici o eroare la rulare, totul este in regula. Vom invata imediat ce face aceasta comanda, daca nu v-ati dat deja seama :)
+
+## 3. Instalare PyCharm
+
+### 3.1 Pycharm pentru Linux
+
+### 3.2 Pycharm pentru Windows
+
+Link-ul de instalare se gaseste [aici](https://www.jetbrains.com/pycharm/download/download-thanks.html?platform=windows&code=PCC).
+
+Pas 1: Lansam executabilul:
+
+Pas 2: Next next next.... (optional, se alege un folder de instalare altul decat cel default):
+
+Pas 3: Se alege tipul de launcher potrivit in comformitate cu arhitectura procesorului:
+
+Pas 4: Install..:
+
+Pas 5: Finish: 
+
+Pas 6: La prima rulare, se alege "Do not import settings", daca nu ati mai avut PyCharm instalat:
+
+Pas 7: Se creeaza un proiect, iar in folderul proiectului se adauga un nou fisier Python: 
+
+Pas 8: Hello, Python! -- daca exista erori la rulare, vezi [4.2](#42-pycharm-pentru-windows):
+
+## 4. Instalare Python 2
+
+### 3.1 Python 2 pentru Linux
+
+### 3.2 Python 2 pentru Windows
