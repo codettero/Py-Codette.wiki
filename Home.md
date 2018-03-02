@@ -182,6 +182,13 @@ Pas 8: Hello, Python! -- daca exista erori la rulare, vezi [4.2](#42-pycharm-pen
 
 In mod normal, python 2 este instalat by default pe Linux. Daca nu se poate rula comanda de la pasul 3.1.6, se executa urmatoarele comenzi: 
 
+`sudo apt update`
+
+`sudo apt dist-upgrade`
+
+`sudo apt install python2.7 python-pip`
+
+
 ### 4.2 Python 2 pentru Windows
 
 Link-ul de instalare se gaseste [aici](https://www.python.org/downloads/).
