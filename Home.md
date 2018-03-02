@@ -188,9 +188,9 @@ Pas 4: Finish :)
 
 ## 5. Instalare PyQt4
 
-### 4.1 PyQt4 pentru Linux
+### 5.1 PyQt4 pentru Linux
 
-### 4.2 PyQt4 pentru Windows
+### 5.2 PyQt4 pentru Windows
 
 Link-ul de instalare se gaseste [aici](https://sourceforge.net/projects/pyqt/files/).
 
