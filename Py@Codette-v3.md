@@ -113,3 +113,5 @@ Pas 2: Se executa comanda `sudo apt-get install libqt4-dev`
 
 ### 3.2 PyQt5 pentru Windows
 
+Pas 1: Se copiaza continutul [acestui fisier](https://raw.githubusercontent.com/codettero/Py-Codette/master/wiki_stuff/get-pip%20(1).py) intr-un document notepad pe care il numim `pip.py`
+
