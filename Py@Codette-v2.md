@@ -1,7 +1,7 @@
 
 ***
 
-# Getting ready for Py@Codette!
+# Getting ready for Py@Codette v2!
 
 In cardul workshop-urilor de Python organizate de Codette, vom lucra cu anumite programe si tool-uri precum **Anaconda** sau **pyautogui**. Deoarece instalarea acestora nu este un proces intocmai fun si error-free ne-am gandit ca ar fi mult mai eficient ca voi, participantele, sa veniti direct cu laptop-urile pregatite de workshop, in loc sa pierdem timp si rabdare la inceputul zilei.
 
