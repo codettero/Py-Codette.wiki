@@ -3,7 +3,7 @@
 
 # Getting ready for Py@Codette v3!
 
-In cardul workshop-urilor de Python organizate de Codette, vom lucra cu anumite programe si tool-uri precum **Pycharm** sau **PyQt4**. Deoarece instalarea acestora nu este un proces intocmai fun si error-free ne-am gandit ca ar fi mult mai eficient ca voi, participantele, sa veniti direct cu laptop-urile pregatite de workshop, in loc sa pierdem timp si rabdare la inceputul zilei.
+In cardul workshop-urilor de Python organizate de Codette, vom lucra cu anumite programe si tool-uri precum **Pycharm** sau **PyQt**. Deoarece instalarea acestora nu este un proces intocmai fun si error-free ne-am gandit ca ar fi mult mai eficient ca voi, participantele, sa veniti direct cu laptop-urile pregatite de workshop, in loc sa pierdem timp si rabdare la inceputul zilei.
 
 1. [Instalare PyCharm](#1-instalare-pycharm)
     * [Linux](#11-pycharm-pentru-linux)
@@ -11,9 +11,9 @@ In cardul workshop-urilor de Python organizate de Codette, vom lucra cu anumite 
 2. [Instalare Python 2](#2-instalare-python-2)
     * [Linux](#21-python-2-pentru-linux)
     * [Windows](#22-python-2-pentru-windows)
-3. [Instalare PyQt4](#3-instalare-pyqt4)
+3. [Instalare PyQt](#3-instalare-pyqt)
     * [Linux](#31-pyqt4-pentru-linux)
-    * [Windows](#32-pyqt4-pentru-windows)
+    * [Windows](#32-pyqt5-pentru-windows)
 
 ## 1. Instalare PyCharm
 
@@ -103,7 +103,7 @@ Pas 3: Next next next....
 
 Pas 4: Finish :)
 
-## 3. Instalare PyQt4
+## 3. Instalare PyQt
 
 ### 3.1 PyQt4 pentru Linux
 
@@ -111,14 +111,5 @@ Pas 1: Se executa comanda `sudo apt-get install python-qt4`
 
 Pas 2: Se executa comanda `sudo apt-get install libqt4-dev`
 
-### 3.2 PyQt4 pentru Windows
+### 3.2 PyQt5 pentru Windows
 
-Link-ul de instalare se gaseste [aici](https://sourceforge.net/projects/pyqt/files/).
-
-Pas 1: Lansam executabilul:
-
-Pas 2: Next, I agree, next.... (optional, se alege un folder de instalare altul decat cel default):
-
-Pas 3: Asteptam...
-
-Pas 4: Done!
