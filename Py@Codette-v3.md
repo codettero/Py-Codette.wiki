@@ -76,7 +76,7 @@ Pas 8: Hello, Python! -- daca exista erori la rulare, vezi [4.2](#42-pycharm-pen
 
 ### 2.1 Python 2 pentru Linux
 
-In mod normal, python 2 este instalat by default pe Linux. Daca nu se poate rula comanda de la pasul 3.1.6, se executa urmatoarele comenzi: 
+In mod normal, python 2 este instalat by default pe Linux. Daca nu se poate rula comanda de la pasul 1.1.6, se executa urmatoarele comenzi: 
 
 `sudo apt update`
 
