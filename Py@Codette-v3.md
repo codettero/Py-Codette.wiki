@@ -115,11 +115,19 @@ Pas 2: Se executa comanda `sudo apt-get install libqt4-dev`
 
 Pas 1: Se copiaza continutul [acestui fisier](https://raw.githubusercontent.com/codettero/Py-Codette/master/wiki_stuff/get-pip%20(1).py) intr-un document notepad pe care il numim `pip.py` si il salvam ca "All files"
 
+![pas 1](https://github.com/codettero/Py-Codette/blob/master/wiki_stuff/PyQt_Windows_1.JPG)
+
 Pas 2: Se deschide command prompt ca administrator si se navigheaza in folderul in care am salvat fisierul `pip.py` de mai sus, folosind comanda `cd cale\catre\fisier` (output-ul comenzii ar trebui sa fie diferit decat cel din figura)
+
+![pas 2](https://github.com/codettero/Py-Codette/blob/master/wiki_stuff/PyQt_Windows_2.JPG)
 
 Pas 3: Se efectueaza comanda `pip install PyQt5`(output-ul comenzii ar trebui sa fie diferit decat cel din figura, daca nu ati mai lucrat cu PyQt5 pana acum -- ar trebui sa inceapa procesul de instalare a pachetului)
 
+![pas 3](https://github.com/codettero/Py-Codette/blob/master/wiki_stuff/PyQt_Windows_3.JPG)
+
 Pas 4: In Pycharm, se creaza un nou fisier .py si se scrie urmatoarea linie de cod `import PyQt5`, dupa care se ruleaza. Daca nu apar erori, pachetul a fost instalat cu succes.
+
+![pas 4](https://github.com/codettero/Py-Codette/blob/master/wiki_stuff/PyQt_Windows_4.JPG)
 
 
 
