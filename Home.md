@@ -216,6 +216,10 @@ Pas 4: Finish :)
 
 ### 5.1 PyQt4 pentru Linux
 
+Pas 1: Se executa comanda `sudo apt-get install python-qt4`
+
+Pas 2: Se executa comanda `sudo apt-get install libqt4-dev`
+
 ### 5.2 PyQt4 pentru Windows
 
 Link-ul de instalare se gaseste [aici](https://sourceforge.net/projects/pyqt/files/).
