@@ -1,16 +1,23 @@
-3. [Instalare PyCharm](#3-instalare-pycharm)
-    * [Linux](#31-pycharm-pentru-linux)
-    * [Windows](#32-pycharm-pentru-windows)
-4. [Instalare Python 2](#4-instalare-python-2)
-    * [Linux](#41-python-2-pentru-linux)
-    * [Windows](#42-python-2-pentru-windows)
-5. [Instalare PyQt4](#5-instalare-pyqt4)
-    * [Linux](#51-pyqt4-pentru-linux)
-    * [Windows](#52-pyqt4-pentru-windows)
 
-## 3. Instalare PyCharm
+***
 
-### 3.1 Pycharm pentru Linux
+# Getting ready for Py@Codette v3!
+
+In cardul workshop-urilor de Python organizate de Codette, vom lucra cu anumite programe si tool-uri precum **Pycharm** sau **PyQt4**. Deoarece instalarea acestora nu este un proces intocmai fun si error-free ne-am gandit ca ar fi mult mai eficient ca voi, participantele, sa veniti direct cu laptop-urile pregatite de workshop, in loc sa pierdem timp si rabdare la inceputul zilei.
+
+1. [Instalare PyCharm](#1-instalare-pycharm)
+    * [Linux](#11-pycharm-pentru-linux)
+    * [Windows](#12-pycharm-pentru-windows)
+2. [Instalare Python 2](#2-instalare-python-2)
+    * [Linux](#21-python-2-pentru-linux)
+    * [Windows](#22-python-2-pentru-windows)
+3. [Instalare PyQt4](#3-instalare-pyqt4)
+    * [Linux](#31-pyqt4-pentru-linux)
+    * [Windows](#32-pyqt4-pentru-windows)
+
+## 1. Instalare PyCharm
+
+### 1.1 Pycharm pentru Linux
 
 Pas 1: Dam comanda urmatoare: `sudo add-apt-repository ppa:mystic-mirage/pycharm` . (Output-ul comenzii poate fi diferit in functie de acualitatea sistemului de operare)
 ![pas 1](https://github.com/codettero/Py-Codette/blob/master/wiki_stuff/PycharmLinux1.png)
@@ -29,7 +36,7 @@ Pas 5: Se adauga un nou fisier python la proiectul nou creat:
 Pas 6: Hello Python!
 ![pas 6](https://github.com/codettero/Py-Codette/blob/master/wiki_stuff/PycharmLinux6.png)
 
-### 3.2 Pycharm pentru Windows
+### 1.2 Pycharm pentru Windows
 
 Link-ul de instalare se gaseste [aici](https://www.jetbrains.com/pycharm/download/download-thanks.html?platform=windows&code=PCC).
 
@@ -65,9 +72,9 @@ Pas 8: Hello, Python! -- daca exista erori la rulare, vezi [4.2](#42-pycharm-pen
 
 ![pas 8](https://github.com/codettero/Py-Codette/blob/master/wiki_stuff/PycharmWindows8.JPG)
 
-## 4. Instalare Python 2
+## 2. Instalare Python 2
 
-### 4.1 Python 2 pentru Linux
+### 2.1 Python 2 pentru Linux
 
 In mod normal, python 2 este instalat by default pe Linux. Daca nu se poate rula comanda de la pasul 3.1.6, se executa urmatoarele comenzi: 
 
@@ -78,7 +85,7 @@ In mod normal, python 2 este instalat by default pe Linux. Daca nu se poate rula
 `sudo apt install python2.7 python-pip`
 
 
-### 4.2 Python 2 pentru Windows
+### 2.2 Python 2 pentru Windows
 
 Link-ul de instalare se gaseste [aici](https://www.python.org/downloads/).
 
@@ -96,15 +103,15 @@ Pas 3: Next next next....
 
 Pas 4: Finish :)
 
-## 5. Instalare PyQt4
+## 3. Instalare PyQt4
 
-### 5.1 PyQt4 pentru Linux
+### 3.1 PyQt4 pentru Linux
 
 Pas 1: Se executa comanda `sudo apt-get install python-qt4`
 
 Pas 2: Se executa comanda `sudo apt-get install libqt4-dev`
 
-### 5.2 PyQt4 pentru Windows
+### 3.2 PyQt4 pentru Windows
 
 Link-ul de instalare se gaseste [aici](https://sourceforge.net/projects/pyqt/files/).
 
