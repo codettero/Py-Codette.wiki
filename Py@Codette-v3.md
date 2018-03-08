@@ -1,3 +1,13 @@
+3. [Instalare PyCharm](#3-instalare-pycharm)
+    * [Linux](#31-pycharm-pentru-linux)
+    * [Windows](#32-pycharm-pentru-windows)
+4. [Instalare Python 2](#4-instalare-python-2)
+    * [Linux](#41-python-2-pentru-linux)
+    * [Windows](#42-python-2-pentru-windows)
+5. [Instalare PyQt4](#5-instalare-pyqt4)
+    * [Linux](#51-pyqt4-pentru-linux)
+    * [Windows](#52-pyqt4-pentru-windows)
+
 ## 3. Instalare PyCharm
 
 ### 3.1 Pycharm pentru Linux
