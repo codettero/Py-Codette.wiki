@@ -8,7 +8,7 @@ In cardul workshop-urilor de Python organizate de Codette, vom lucra cu anumite 
 1. [Instalare PyCharm](#1-instalare-pycharm)
     * [Linux](#11-pycharm-pentru-linux)
     * [Windows](#12-pycharm-pentru-windows)
-2. [Instalare Python 2](#2-instalare-python)
+2. [Instalare Python](#2-instalare-python)
     * [Linux](#21-python-2-pentru-linux)
     * [Windows](#22-python-3-pentru-windows)
 3. [Instalare PyQt](#3-instalare-pyqt)
@@ -87,7 +87,7 @@ In mod normal, python 2 este instalat by default pe Linux. Daca nu se poate rula
 
 ### 2.2 Python 3 pentru Windows
 
-Se urmareste tutorialul de instalare Anaconda pentru Windows de [aici](https://github.com/codettero/Py-Codette/wiki/Py@Codette-v2#12-anaconda-pentru-windows). 
+Pentru participantele care nu au mai lucrat cu Anaconda, se urmareste tutorialul de instalare Anaconda pentru Windows de [aici](https://github.com/codettero/Py-Codette/wiki/Py@Codette-v2#12-anaconda-pentru-windows). 
 
 ## 3. Instalare PyQt
 
