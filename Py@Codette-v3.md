@@ -72,7 +72,7 @@ Pas 8: Hello, Python! -- daca exista erori la rulare, vezi [4.2](#42-pycharm-pen
 
 ![pas 8](https://github.com/codettero/Py-Codette/blob/master/wiki_stuff/PycharmWindows8.JPG)
 
-## 2. Instalare Python 2
+## 2. Instalare Python
 
 ### 2.1 Python 2 pentru Linux
 
