@@ -8,9 +8,9 @@ In cardul workshop-urilor de Python organizate de Codette, vom lucra cu anumite 
 1. [Instalare PyCharm](#1-instalare-pycharm)
     * [Linux](#11-pycharm-pentru-linux)
     * [Windows](#12-pycharm-pentru-windows)
-2. [Instalare Python 2](#2-instalare-python-2)
+2. [Instalare Python 2](#2-instalare-python)
     * [Linux](#21-python-2-pentru-linux)
-    * [Windows](#22-python-2-pentru-windows)
+    * [Windows](#22-python-3-pentru-windows)
 3. [Instalare PyQt](#3-instalare-pyqt)
     * [Linux](#31-pyqt4-pentru-linux)
     * [Windows](#32-pyqt5-pentru-windows)
@@ -85,23 +85,9 @@ In mod normal, python 2 este instalat by default pe Linux. Daca nu se poate rula
 `sudo apt install python2.7 python-pip`
 
 
-### 2.2 Python 2 pentru Windows
+### 2.2 Python 3 pentru Windows
 
-Link-ul de instalare se gaseste [aici](https://www.python.org/downloads/).
-
-Pas 1: Se alege ultima versiune de Python 2:
-
-![pas 1](https://github.com/codettero/Py-Codette/blob/master/wiki_stuff/Python2Windows1.JPG)
-
-Pas 2: Se instaleaza "For all Users". Optional, se alege un folder de instalare in afara de cel default:
-
-![pas 2](https://github.com/codettero/Py-Codette/blob/master/wiki_stuff/Python2Windows2.JPG)
-
-Pas 3: Next next next....
-
-![pas 3](https://github.com/codettero/Py-Codette/blob/master/wiki_stuff/Python2Windows3.JPG)
-
-Pas 4: Finish :)
+Se urmareste tutorialul de instalare Anaconda pentru Windows de [aici](https://github.com/codettero/Py-Codette/wiki/Py@Codette-v2#12-anaconda-pentru-windows). 
 
 ## 3. Instalare PyQt
 
