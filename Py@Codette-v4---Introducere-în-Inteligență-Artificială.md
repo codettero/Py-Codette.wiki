@@ -47,6 +47,24 @@ Toate acestea, pentru un computer nu sunt deloc ceva extrem de simplu de făcut.
 
 Se poate spune că research-ul a ajuns destul de departe pe partea de procesare de imagini, există, ca fapt divers, disciplina numită Computer Vision, care a ajuns la performanțe impresionante, așa cum ne povestește Fei-Fei Li [aici](https://www.youtube.com/watch?v=ylVsqXzlJqA). Dar asta nu are nicio treabă cu alte subdomenii, precum Natural Language Processing, adică nu ajută cu nimic un AI să înțeleagă text. Asta duce la dezvoltarea unei inteligențe înguste. AI-ul meu o să fie bun la a înțelege ce se întâmplă în imagini, sau să înțeleagă text audio, etc. Dar nu o să le poate face pe toate deodată și să le învețe în același fel. Speranța merge către unificarea metodelor și contruirea unui AI cu capacitatea de a învăța din orice subdomeniu la fel.
 
+Mai multe despre milestone-urile pe care le mai avem de trecut pentru a putea declara că am ajuns să programăm inteligență de nivel uman în mașini, puteți citi în [articolul acesta extrem de interesant.](https://www.huffingtonpost.com/entry/human-level-ai-how-far-are-we_us_59ecc013e4b092f9f241931e?guccounter=1)
+
+### Ar trebui să ne facem griji de ce poate aduce Inteligența Artificială asupra omenirii?
+Dacă ne-am uitat la suficient de multe filme SF și nu am scris niciodată cod, cu siguranță suntem la nivelul ăsta de "IA este ceva rău pentru că ne apropie tot mai mult de era în care roboții vor cuceri lumea."
+Dar haide să aflăm ce are de spus despre asta Yann Lecun, cel ce conduce cercetarea pe AI la Facebook:
+> Behavior like becoming violent when we feel threatened, being jealous, wanting exclusive access to resources, preferring our next of kin to strangers, etc were built into us by evolution for the survival of the species. Intelligent machines will not have these basic behavior unless we explicitly build these behaviors into them.
+
+Cu alte cuvinte, noi suntem ăia maleficii și dacă vreodată mașinile ajung să cucerească lumea, responsabilitatea știm unde stă. Ca orice descoperire nouă și extrem de puternică, desigur că putem păstra niște rezerve, pentru că până la urmă, o tehnologie este la fel de bună ca cel care o utilizează. Iar Inteligența Artificială poate, cu siguranță, să fie angajată în task-uri care să confirme unele motive de îngrijorare.
+
+Andrew Ng, membru fondator la Google Brain și fost responsabil șef pe AI la Baidu, exprimă pe scurt cam cum sună afirmațiile de genul "Robots will take over the world":
+> The reason I say that I don’t worry about AI turning evil is the same reason I don’t worry about overpopulation on Mars before setting foot on it.
+
+Aveți [aici](https://www.theregister.co.uk/2015/03/19/andrew_ng_baidu_ai/) un articol în care este scoasă în evidență afirmația de mai sus a lui Andrew.
+
+## Câteva considerații mai teoretice despre IA
+Inteligența Artificială nu este o disciplină de sine stătătoare. Ea implică, de cele mai mute ori și o oarecare cunoaștere a unuia sau a mai multora din domeniile din figura de mai jos.
+<img align="left" src="Py4_Artificial_Intelligence/wiki_images/AI_related_disciplines.png">
+
 ## Referințe
 [Artificial Intelligence Overview](https://www.tutorialspoint.com/artificial_intelligence/artificial_intelligence_overview.htm )
 
@@ -55,3 +73,7 @@ Se poate spune că research-ul a ajuns destul de departe pe partea de procesare 
 [The data that transformed AI research—and possibly the world](https://qz.com/1290479/alibaba-baidu-tencent-all-investing-in-key-apple-manufacturer-foxconn-industrial-internet/)
 
 [Stanford Engineering's Fei-Fei Li explores visual intelligence in computers](https://www.youtube.com/watch?v=ylVsqXzlJqA)
+
+[Human-level AI: how far are we?](https://www.huffingtonpost.com/entry/human-level-ai-how-far-are-we_us_59ecc013e4b092f9f241931e?guccounter=1)
+
+[ Data Centre Arrow HPC AI guru Ng: Fearing a rise of killer robots is like worrying about overpopulation on Mars](https://www.theregister.co.uk/2015/03/19/andrew_ng_baidu_ai/)
