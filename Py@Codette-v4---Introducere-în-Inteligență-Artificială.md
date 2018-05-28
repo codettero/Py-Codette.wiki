@@ -12,5 +12,16 @@ Deși Inteligența Artificială începe să devină o parte tot mai prezentă î
 ### Definiție
 _Când vorbim despre **Inteligență Artificială**, în general ne vom referi la un **software**, un **program** cu ceva **mecanism de învățare**, care apoi folosește cunoștințele acumulate, ca să **ia decizii** în noi situații, la fel (sau cât mai aproape de) cum facem noi, oamenii._
 
+### Scop și Mijloace
+În IA se încearcă a se oferi computer-ului abilitatea de a raționa cât mai aproape de felul cum ar face-o un om.
+Pentru asta, se observă îndeaproape felul cum gândește un utilizator uman, ce face în diverse situații (ca să putem fi capabili de a copia mecanismul în cauză).
+
+Pusă altfel problema, putem spune că target-ul din AI este **determinarea conceptului de “similaritate”**. E ușor pt un computer să ne zică dacă două poze ale unui măr sunt identice sau dacă două propoziții sunt identice. Dar noi vrem să ne zică dacă două poze a două mere diferite din două unghiuri diferite conțin același obiect, și anume un măr. Se numește **capacitate de generalizare** ceea ce vrem noi aici.
+
+Alex Rudnicky, profesor la Universitatea Carnegie Mellon a pus problema scopului IA-ului, într-o altă formă, la fel de adevărată:
+> Reducerea unui comportament uman complex într-o formă în care să poată fi tratat din punct de vedere computațional. Asta ne permite să construim sisteme care să preia activități complexe ce le-ar fi utile oamenilor.
+
 ## Referințe
+[Artificial Intelligence Overview](https://www.tutorialspoint.com/artificial_intelligence/artificial_intelligence_overview.htm )
+
 [The Quartz Guide To Artificial Intelligence](https://qz.com/1046350/the-quartz-guide-to-artificial-intelligence-what-is-it-why-is-it-important-and-should-we-be-afraid/ )
