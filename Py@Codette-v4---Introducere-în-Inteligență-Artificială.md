@@ -63,7 +63,7 @@ Aveți [aici](https://www.theregister.co.uk/2015/03/19/andrew_ng_baidu_ai/) un a
 
 ## Câteva considerații mai teoretice despre IA
 Inteligența Artificială nu este o disciplină de sine stătătoare. Ea implică, de cele mai mute ori și o oarecare cunoaștere a unuia sau a mai multora din domeniile din figura de mai jos.
-<img align="left" src="Py4_Artificial_Intelligence/wiki_images/AI_related_disciplines.png">
+<img align="left" src="Py-Codette/Py4_Artificial_Intelligence/wiki_images/AI_related_disciplines.png">
 
 ## Referințe
 [Artificial Intelligence Overview](https://www.tutorialspoint.com/artificial_intelligence/artificial_intelligence_overview.htm )
