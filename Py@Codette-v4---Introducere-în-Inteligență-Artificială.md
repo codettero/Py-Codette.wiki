@@ -21,6 +21,13 @@ Pusă altfel problema, putem spune că target-ul din AI este **determinarea conc
 Alex Rudnicky, profesor la Universitatea Carnegie Mellon a pus problema scopului IA-ului, într-o altă formă, la fel de adevărată:
 > Reducerea unui comportament uman complex într-o formă în care să poată fi tratat din punct de vedere computațional. Asta ne permite să construim sisteme care să preia activități complexe ce le-ar fi utile oamenilor.
 
+### De ce ar trebui să ne pese de IA?
+Există multe păreri contra acestei discipline ce a câștigat relativ recent popularitate. De obicei aceste păreri tind să cam fie emise de către autori neavizați și care au idei minime (Matrix-Level) despre acest domeniu.
+
+Adevărul este că, IA-ul vine ca o soluție ieftină la **automatizarea unor munci** (oarecum) **repetitive** pe care le făceau odată utilizatori umani. Putem fi cârcotași aici și să zicem că eliminăm niște job-uri din ecuație. Mda.. dar creem altele: mai exciting și mai bine plătite. Noi ca specie trebui să continuăm să evoluăm, și cu atât mai mult vom putea să facem treaba asta, cu cât vom lăsa mașinile să preia o parte din task-urile noastre boring și care ne solicită o bucățică infimă de creier(mult sub capacitatea noastră).
+
+Trebuie să încercăm să vedem beneficiile acestui domeniu și să ne gândim că el face pentru industrie ce a făcut invenția mașinilor pentru transport: înlocuirea cailor cu mașini, apoi apariția camioanelor, etc. Să nu vorbim prea devreme și să nu fim prea reticenți. Desigur că va fi și un impact negativ asupra societății. Asta se întâmplă la trecerea dintr-o eră tehnologică la alta în general. Dar câte beneficii anunță să aducă… just think about it.
+
 ## Referințe
 [Artificial Intelligence Overview](https://www.tutorialspoint.com/artificial_intelligence/artificial_intelligence_overview.htm )
 
