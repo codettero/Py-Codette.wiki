@@ -29,16 +29,27 @@ Adevărul este că, IA-ul vine ca o soluție ieftină la **automatizarea unor mu
 Trebuie să încercăm să vedem beneficiile acestui domeniu și să ne gândim că el face pentru industrie ce a făcut invenția mașinilor pentru transport: înlocuirea cailor cu mașini, apoi apariția camioanelor, etc. Să nu vorbim prea devreme și să nu fim prea reticenți. Desigur că va fi și un impact negativ asupra societății. Asta se întâmplă la trecerea dintr-o eră tehnologică la alta în general. Dar câte beneficii anunță să aducă… just think about it.
 
 ### De ce e acum un timp potrivit pentru înflorirea AI?
+<img align="left" src="https://qz.com/wp-content/uploads/2017/08/image_classification_004-1.png?w=400">
+
 Nu s-a văzut foarte mult potențial acum 20, 30, 40 de ani, etc, deși multe idei pe care le folosim în zona de AI nu sunt noi, ele datează **din urmă cu 50-60 de ani**.
 Asta s-a întâmplat pentru că ne lipsea **puterea hardware** de a procesa cantitatea de date de care aveam nevoie pentru a antrena un AI. Mai mult decât atât, **ne lipseau aceste date** și **modalitățile de a le colecta** în cantitățile la care avem acces astăzi.
 
 Problema puterii de procesare s-a rezolvat prin anul **2000** când **Nvidia a decis că GPU-urile lor sunt potrivite pentru a rula rețele neurale.**
 
-Pe urmă, în **2009** a fost publicată o **bază de date imensă**, numită **ImageNet**, cu mai mult de 3 milioane de imagini cu etichete despre ce conțineau acestea. Tot Fei-Fei Li, cea care a lansat ImageNet, a făcut și o competiție anuală, unde s-au văzut rezultatele rulării unor algoritmi de AI pe acest set uriaș de date.
+Pe urmă, în **2009** a fost publicată o **bază de date imensă**, numită **ImageNet**, cu mai mult de 3 milioane de imagini cu etichete despre ce conțineau acestea. Tot Fei-Fei Li, [cea care a lansat ImageNet](https://qz.com/1290479/alibaba-baidu-tencent-all-investing-in-key-apple-manufacturer-foxconn-industrial-internet/), a făcut și o competiție anuală, unde s-au văzut rezultatele rulării unor algoritmi de AI pe acest set uriaș de date. Putem să vedem în imaginea alăturată, preluată din articoulul [de aici](https://qz.com/1046350/the-quartz-guide-to-artificial-intelligence-what-is-it-why-is-it-important-and-should-we-be-afraid/), cam cât s-au îmbunătățit rezultatele pentru clasificarea de imagini în ultimii șapte ani, odată ce au fost puse la un loc cele două elemente esențiale despre care am vorbit mai sus: anume puterea de antrenare (prin intermadiul utilizării GPU-urilor) și cantitatea de date (odată cu apariția setului ImageNet). 
 
-Popularitatea a crescut pentru că au început în sfârșit și companiile să vadă cât de bine merg lucrurile și câte posibilități aduce partea asta de AI.
+Popularitatea domeniului despre care vorbim aici, a crescut pentru că au început în sfârșit și companiile să vadă cât de bine merg lucrurile și câte posibilități aduce partea asta de AI.
+
+### Cât de departe am ajuns până acum cu cercetarea din zona de Inteligență Artificială?
+
+Dacă am reușit să vă fac interesați de domeniul acesta, probabil este una dintre primele întrebări care v-au venit în minte. Adevărul este că suntem încă la bazele problemei. Ceea ce nouă, ca oameni ni se pare trivial. Adică să recunoaștem un măr într-o imagine, să facem legătura că el este tot fruct ca și o pară sau o cireașă, că putem face plăcintă folosind mere, etc.
+Toate acestea, pentru un computer nu sunt deloc ceva extrem de simplu de făcut. La fel și cu înțelegerea textului.
+
+Se poate spune că research-ul a ajuns destul de departe pe partea de procesare de imagini, există, ca fapt divers, disciplina numită Computer Vision. Dar asta nu are nicio treabă cu alte subdomenii, precum NLP, adică nu ajută cu nimic un AI să înțeleagă text. Asta duce la dezvoltarea unei inteligențe înguste. AI-ul meu o să fie bun la a înțelege ce se întâmplă în imagini, sau să înțeleagă text audio, etc. Dar nu o să le poate face pe toate deodată și să le învețe în același fel. Speranța merge către unificarea metodelor și contruirea unui AI cu capacitatea de a învăța din orice subdomeniu la fel.
 
 ## Referințe
 [Artificial Intelligence Overview](https://www.tutorialspoint.com/artificial_intelligence/artificial_intelligence_overview.htm )
 
 [The Quartz Guide To Artificial Intelligence](https://qz.com/1046350/the-quartz-guide-to-artificial-intelligence-what-is-it-why-is-it-important-and-should-we-be-afraid/ )
+
+[The data that transformed AI research—and possibly the world](https://qz.com/1290479/alibaba-baidu-tencent-all-investing-in-key-apple-manufacturer-foxconn-industrial-internet/)
