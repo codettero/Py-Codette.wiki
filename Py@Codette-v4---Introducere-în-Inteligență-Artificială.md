@@ -63,7 +63,43 @@ Aveți [aici](https://www.theregister.co.uk/2015/03/19/andrew_ng_baidu_ai/) un a
 
 ## Câteva considerații mai teoretice despre IA
 Inteligența Artificială nu este o disciplină de sine stătătoare. Ea implică, de cele mai mute ori și o oarecare cunoaștere a unuia sau a mai multora din domeniile din figura de mai jos.
-<img align="left" src="Py-Codette/Py4_Artificial_Intelligence/wiki_images/AI_related_disciplines.png">
+<img align="left" width=600px src="https://github.com/codettero/Py-Codette/blob/master/Py4_Artificial_Intelligence/wiki_images/AI_related_disciplines.png">
+
+Pe lângă asta, ca să facem un sistem inteligent cât mai aproape de un subiect uman, ne interesează cel puțin una dintre cele 3 funcții de mai jos pe care un om le îndeplinește cu succes (și implicit):
+* Felul cum **raționează**
+* Felul cum **învață**
+* Partea de **rezolvare a problemelor**.
+
+Partea de **Artificial**, înțelegem că vine din faptul că noi îndesăm inteligența asta într-un computer/sistem printr-un program scris astfel încât sistemul respectiv să aibă un anumit comportament (similar unui utilizator uman) într-o situație/domeniu dat(ă).
+
+Dar, oare… de la ce vine **Intelligence**? Ce înseamnă asta pentru un specialist într-ale IA-ului?
+> The ability of a system to **calculate**, **reason**, **perceive relationships and analogies**, **learn** from experience, **store** and **retrieve** information from memory, **solve problems**, **comprehend** complex ideas, **use natural language fluently**, **classify**, **generalize**, and **adapt** to new situations.
+
+Câteva componente ale inteligenței, așa cum am definit-o aici, le regăsim în imaginea de mai jos, preluată din [acest tutorial](https://www.tutorialspoint.com/artificial_intelligence/artificial_intelligent_systems.htm).
+<img align="left" width=600px src="https://github.com/codettero/Py-Codette/blob/master/Py4_Artificial_Intelligence/wiki_images/intelligence.jpg">
+
+Astfel, un program care conține tehnici de AI:
+* va fi făcut să rezolve probleme cu **grad mare de generalitate**, spre deosebire de unul fără AI, specializat pe un anumit tip de probleme.
+* păstrează structura indiferent de modificările pe care le facem. Modificări care, btw, sunt extrem de ușor și rapid de făcut. Acest lucru nu este neapărat valabil și pentru un program fără AI.
+
+Însă.. revenind la subiectul nostru: concret și formulat academic, la ce e bun IA-ul?
+Pe noi ca și computer scientists ne deranjează **felul cum apar cunoștințele/informațiile din lumea reală** prin următoarele:
+* **dezorganizare** și **formate multiple**
+* **volum uriaș**
+* predispoziție la **schimbare continuă**.
+
+Ca să rezolvăm problema asta, de multe ori vom folosi tehnici de IA ca să **organizăm și folosim eficient datele** în așa fel încât ele să rămână într-o formă ușor de interpretat, să fie ușor de modificat cu scopul de corectare al erorilor și să aibă grad crescut de utilitate chiar și în cele mai incomplete sau innacurate situații.
+
+Așa se face că spectrul de aplicații pentru această disciplină este unul larg:
+* Natural Language Processing
+* Gaming
+* Expert System (aici e nevoie de mai mult decât AI și rezultatul este un sistem capabil să dea sfaturi user-ului într-un domeniu și o situație dată)
+* Vision Systems
+* Recunoașterea vorbirii
+* Recunoașterea scrisului de mână
+* Roboți inteligenți
+
+Nu vom merge mai departe cu partea teoretică, deoarece sunt multe de spus despre fiecare subdomeniu din IA, și fiecare aplicație a acestuia. Noi astăzi ne vom concentra pe partea de game programming și 2 modalități de a adăuga inteligență unui joc. Pe urmă, ne vom duce către zona de Machine Learning, cu o tentă de Natural Language Processing, încercând să facem ceva clasificare de text. De citit paginile următoare de wiki pentru Py@Codette v4 pentru a câștiga mai mult insight despre ce se va face la workshop și despre nivelul începător într-ale Inteligenței Artificiale.
 
 ## Referințe
 [Artificial Intelligence Overview](https://www.tutorialspoint.com/artificial_intelligence/artificial_intelligence_overview.htm )
