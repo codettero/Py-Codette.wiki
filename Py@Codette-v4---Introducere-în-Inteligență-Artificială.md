@@ -42,10 +42,10 @@ Popularitatea domeniului despre care vorbim aici, a crescut pentru că au încep
 
 ### Cât de departe am ajuns până acum cu cercetarea din zona de Inteligență Artificială?
 
-Dacă am reușit să vă fac interesați de domeniul acesta, probabil este una dintre primele întrebări care v-au venit în minte. Adevărul este că suntem încă la bazele problemei. Ceea ce nouă, ca oameni ni se pare trivial. Adică să recunoaștem un măr într-o imagine, să facem legătura că el este tot fruct ca și o pară sau o cireașă, că putem face plăcintă folosind mere, etc.
+Dacă am reușit să vă fac interesați de domeniul acesta, probabil este una dintre primele întrebări care v-au venit în minte. Adevărul este că suntem încă la bazele problemei. Nouă, ca oameni ni se pare trivial, să recunoaștem un măr într-o imagine, să facem legătura că el este tot fruct ca și o pară sau o cireașă, că putem face plăcintă folosind mere, etc.
 Toate acestea, pentru un computer nu sunt deloc ceva extrem de simplu de făcut. La fel și cu înțelegerea textului.
 
-Se poate spune că research-ul a ajuns destul de departe pe partea de procesare de imagini, există, ca fapt divers, disciplina numită Computer Vision. Dar asta nu are nicio treabă cu alte subdomenii, precum NLP, adică nu ajută cu nimic un AI să înțeleagă text. Asta duce la dezvoltarea unei inteligențe înguste. AI-ul meu o să fie bun la a înțelege ce se întâmplă în imagini, sau să înțeleagă text audio, etc. Dar nu o să le poate face pe toate deodată și să le învețe în același fel. Speranța merge către unificarea metodelor și contruirea unui AI cu capacitatea de a învăța din orice subdomeniu la fel.
+Se poate spune că research-ul a ajuns destul de departe pe partea de procesare de imagini, există, ca fapt divers, disciplina numită Computer Vision, care a ajuns la performanțe impresionante, așa cum ne povestește Fei-Fei Li [aici](https://www.youtube.com/watch?v=ylVsqXzlJqA). Dar asta nu are nicio treabă cu alte subdomenii, precum Natural Language Processing, adică nu ajută cu nimic un AI să înțeleagă text. Asta duce la dezvoltarea unei inteligențe înguste. AI-ul meu o să fie bun la a înțelege ce se întâmplă în imagini, sau să înțeleagă text audio, etc. Dar nu o să le poate face pe toate deodată și să le învețe în același fel. Speranța merge către unificarea metodelor și contruirea unui AI cu capacitatea de a învăța din orice subdomeniu la fel.
 
 ## Referințe
 [Artificial Intelligence Overview](https://www.tutorialspoint.com/artificial_intelligence/artificial_intelligence_overview.htm )
@@ -53,3 +53,5 @@ Se poate spune că research-ul a ajuns destul de departe pe partea de procesare 
 [The Quartz Guide To Artificial Intelligence](https://qz.com/1046350/the-quartz-guide-to-artificial-intelligence-what-is-it-why-is-it-important-and-should-we-be-afraid/ )
 
 [The data that transformed AI research—and possibly the world](https://qz.com/1290479/alibaba-baidu-tencent-all-investing-in-key-apple-manufacturer-foxconn-industrial-internet/)
+
+[Stanford Engineering's Fei-Fei Li explores visual intelligence in computers](https://www.youtube.com/watch?v=ylVsqXzlJqA)
