@@ -28,6 +28,16 @@ Adevărul este că, IA-ul vine ca o soluție ieftină la **automatizarea unor mu
 
 Trebuie să încercăm să vedem beneficiile acestui domeniu și să ne gândim că el face pentru industrie ce a făcut invenția mașinilor pentru transport: înlocuirea cailor cu mașini, apoi apariția camioanelor, etc. Să nu vorbim prea devreme și să nu fim prea reticenți. Desigur că va fi și un impact negativ asupra societății. Asta se întâmplă la trecerea dintr-o eră tehnologică la alta în general. Dar câte beneficii anunță să aducă… just think about it.
 
+### De ce e acum un timp potrivit pentru înflorirea AI?
+Nu s-a văzut foarte mult potențial acum 20, 30, 40 de ani, etc, deși multe idei pe care le folosim în zona de AI nu sunt noi, ele datează **din urmă cu 50-60 de ani**.
+Asta s-a întâmplat pentru că ne lipsea **puterea hardware** de a procesa cantitatea de date de care aveam nevoie pentru a antrena un AI. Mai mult decât atât, **ne lipseau aceste date** și **modalitățile de a le colecta** în cantitățile la care avem acces astăzi.
+
+Problema puterii de procesare s-a rezolvat prin anul **2000** când **Nvidia a decis că GPU-urile lor sunt potrivite pentru a rula rețele neurale.**
+
+Pe urmă, în **2009** a fost publicată o **bază de date imensă**, numită **ImageNet**, cu mai mult de 3 milioane de imagini cu etichete despre ce conțineau acestea. Tot Fei-Fei Li, cea care a lansat ImageNet, a făcut și o competiție anuală, unde s-au văzut rezultatele rulării unor algoritmi de AI pe acest set uriaș de date.
+
+Popularitatea a crescut pentru că au început în sfârșit și companiile să vadă cât de bine merg lucrurile și câte posibilități aduce partea asta de AI.
+
 ## Referințe
 [Artificial Intelligence Overview](https://www.tutorialspoint.com/artificial_intelligence/artificial_intelligence_overview.htm )
 
