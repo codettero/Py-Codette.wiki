@@ -4,6 +4,19 @@ La Py@Codette v4, vom discuta despre Inteligență Artificială. Mai specific, p
 De aceea este important să înțelegem câteva lucruri generale de terminologie și concepte în ceea ce privește Învățarea Automată. Sperăm noi, echipa Py@Codette că această pagină de wiki va fi edificatoare în acest sens.
 
 ## Ce Înțelegem prin Machine Learning/Învățare Automată?
+Dacă vă zic că:
+> Învățarea Automată se referă la tehnicile necesare pentru a lucra într-un mod inteligent cu o mare cantitate de date, prin dezvoltarea unor algoritmi utili în a trage niște concluzii despre aceste date.
+
+... s-ar putea să vă uitați câș. Dar hai să începem în același mod în care Kunal Jain și-a început [experimentul](https://www.analyticsvidhya.com/blog/2015/06/machine-learning-basics/)de a învăța un grup de oameni complet străini de acest domeniu, cam cu ce s-ar mânca el:
+
+Ce se întâmplă când căutăm pe Google?
+
+Cum știe Google să ne dea chestii apropiate de ce am vrea noi să găsim, conform căutării și intereselor noastre?
+
+Cât de multe căutări credeți că servește Google zilnic?
+
+Credeți că sunt oameni care stau acolo și analizează ce ne place nouă să vedem și ne redirecționează click-urile?
+Nu. Ăsta e un task imposibil de realizat de un utilizator uman. Aici vine partea de ML și explicația de mai sus.
 
 
 ## Cum este Învățarea Automată diferită de alte discipline?
