@@ -44,9 +44,28 @@ Cum este Învățarea Automată diferită de...
 
 Relația dintre Inteligență Artificială, Învățare Automată și Rețele Neurale, o vedem și în imaginea de mai jos.
 
-<img align="left" src="https://github.com/codettero/Py-Codette/blob/master/Py4_Artificial_Intelligence/wiki_images/AI_ML_NN(1).png">
+<img align="center" src="https://github.com/codettero/Py-Codette/blob/master/Py4_Artificial_Intelligence/wiki_images/AI_ML_NN(1).png">
 
 ## Etapele de realizare a Învățării Automate
+Câțiva pași mai mari, mai generali, și valabili în realizarea Învățării Automate, putem să-i observăm cum se succed în diagrama de mai jos.
+
+<img align="center" src="https://github.com/codettero/Py-Codette/blob/master/Py4_Artificial_Intelligence/wiki_images/ML%20steps.png">
+
+Nu o să insistăm foarte mult pe acești pași, pentru că suntem abia la basics cu acest workshop. Dar vor veni vremuri când ne vom vedea nevoiți să punem mult accent pe fiecare dintre acestea.
+
+O să zicem așa: **datele** par a fi o parte destul de boring în toată treaba cu ML, și indeed, poate că de multe ori nu o să vedem prea mult excitement aici. Dar adevărul este că înțelegerea datelor pe care le avem la dispoziție, reprezintă primul mare pas către un rezultat corect, fie că vorbim despre clasificare de imagini, de text, sunet, etc. Când ceva merge prost, o să ne vedem nevoiți să ne întoarcem la date, pentru că, de obicei, ele au răspunsurile.
+
+De exemplu ajungem într-un punct când modelul pe care l-am construit, nu are performanța dorită. De exemplu, are o acuratețe foarte slabă. Aici s-ar putea să însemne că datele pe care le avem nu sunt suficiente. Sau pur și simplu că nu am adnotat corespunzător datele și am derutat modelul. Dacă acesta, de pildă, trebuia să facă diferența între două clase, și nu face asta corect, deși are extrem de multe samples în setul de date, s-ar putea ca sample-urile să fie adnotate greșit. Cauze aici ar putea fi multiple. Se poate ca o bună parte din date să fi fost adnotate de cineva care nu era suficient de familiar cu task-ul sau care era foarte obosit și a uitat de guidelines de adnotare. S-ar putea ca un singur om să fi făcut adnotarea. Iar asta, în unele cazuri, este extrem de greșit.
+
+Datele astea sunt stocate în format csv, json, SQL (dacă vorbim de text). La imagini este un pic mai complicat, dar nu vorbim despre asta acum.
+
+**Abstractizarea datelor**
+Formatul pe care îl dăm datelor trebuie să fie unul cât mai simplu de procesat și de înțeles prin fazele de training, pentru a se realiza cu succes scopul clasificării noastre.
+De exemplu, dacă vreau, ca be baza unor caracteristici, precum: vârstă, sex, venit anual, cazier, etc, etc. să determin dacă cineva este eligibi de a primi un credit, trebuie ca unele date să le pun în format numeric, ca să pot face niște calcule asupra lor (mai târziu).
+
+**Generalizarea**
+Vrem să tragem niște concluzii și să fim capabili să facem predicții și pe date pe care nu le-am văzut până acum. De aceea, in faza de test, ne pasă de capacitatea de generalizare a modelului nostru.
+
 
 Există câțiva pași comuni în orice task de Machine Learning:
 1. **Colectarea datelor**
