@@ -48,6 +48,21 @@ Relația dintre Inteligență Artificială, Învățare Automată și Rețele Ne
 
 ## Etapele de realizare a Învățării Automate
 
+Există câțiva pași comuni în orice task de Machine Learning:
+1. **Colectarea datelor**
+Aici trebuie să fim atenți la **sursele de unde ne luăm datele**: cu cât mai **variate**, cu atât mai bine.
+**Volumul de date** este foarte important. În funcție de task-ul de îndeplinit, s-ar putea ca setul de date să trebuiască să fie tot **mai mare**, pentru a ajunge la rezultate satisfăcătoare.
+2. **Pregătirea datelor**
+Acest pas implică **determinarea calității datelor** colectate și, de cele mai multe ori, **fixarea unor issues comune** precum:
+    * **Date care lipsesc**
+    * **Outliers** - date cu proprietăți cu mult în afara celor obișnuite pentru categoria din care fac parte.
+3. **Antrenarea unui model** - implică alegerea unui algoritm corespunzător, în funcție de problema de rezolvat. La asta de adaugă reprezentarea datelor intr-o formă corespunzătoare modelului.
+Pentru asta **se împart datele în doua submulțimi: training și test**. Proporția în care facem împărțeala depinde si de cât de mare este setul de date, și de alți factori ce țin de algoritm, sau observații pe care le-am făcut în faza anterioară asupra setului de date:
+    * **Datele de antrenare**, se folosesc pentru a dezvolta modelul, pe baza lor acesta învață cum să distingă diverse categorii.
+    * **Datele din mulțimea de test** le folosim ca referință, să vedem cât de bine se descurcă modelul construit.
+4. **Evaluarea modelului** - este pasul la care vrem să vedem cam ce acuratețe dă modelul nostru pe date pe care nu le-a mai văzut până acum. O altă modalitate de determinare a puterii de generalizare a modelului, poate fi prin testarea acestuia pe date dintr-o categorie care pur și simplu nu a fost folosită deloc la training. De exemplu vreau să determin review-uri negative de filme. Și iau date din setul de date pus la dispozitie de imdb. Dar fac antrenarea pe orice mai puțin review-urile filmelor de acțiune. Apoi testez pe acestea.
+5. **Îmbunătățirea performanței** - etapă în care se ajunge la niște concluzii. S-ar putea ca acuratețea obținută să nu fie ce ne dorim. Ce facem? Am putea să alegem alt algoritm sau să venim cu mai multe date. Poate datele nu au fost “curățate” și pregătite corespunzător.. Etc.
+
 ## Tipuri de învățare
 
 ## Referințe
