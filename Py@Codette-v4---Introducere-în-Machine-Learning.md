@@ -35,6 +35,9 @@ Cum este Învățarea Automată diferită de...
   * Când spunem **Deep Learning**, mergem câțiva pași înaintea a ceea ce face Învățarea Automată. Mai concret,vorbim despre o părticică din zona de Machine Learning: ANNs (**Artificial Neural Networks**). Aici ne ducem un pic către conceptele de funcționare ale creierului uman, ca să facilităm explicarea unor funcții matematice implicate în modelarea rețelei. Un subiect atât de vast își va primi meritatul workshop, în toamnă. Momentan o să rămână focusul pe AI și ML.
 
 * ... Data Mining?
-  * Haideți să luăm un exemplu mai vizual.
+  * Haideți să luăm un exemplu mai vizual. Folosim Machine Learning ca să învățăm un robot diferența dintre un câine și o pisică și să le recunoască în imagini. Zicem că am făcut Data Mining atunci când am "pus" un program să ne colecteze de pe net imagini cu câini și imagini cu pisici și începem să ne "jucăm" cu aceste imagini ca și simple adunături de pixeli, fără a ne stresa să le înțelegem neapărat. Ne uităm mai degrabă la calitatea imaginilor, rezoluție, culori, poate căutăm să uniformizăm și să le aducem pe toate la format alb-negru sau la aceleași dimensiuni, să vedem dacă avem duplicate și să le eliminăm, etc.
+  * Kunal Jain o spune foarte bine:
+  * > Teaching someone how to dance is Machine Learning. And using someone to find best dance centers in the city is Data Mining. 
+
 ## Referințe
 [Machine Learning Basics](https://www.analyticsvidhya.com/blog/2015/06/machine-learning-basics/ )
