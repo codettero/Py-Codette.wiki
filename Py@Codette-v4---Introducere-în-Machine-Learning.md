@@ -16,12 +16,18 @@ Cum știe Google să ne dea chestii apropiate de ce am vrea noi să găsim, conf
 Cât de multe căutări credeți că servește Google zilnic?
 
 Credeți că sunt oameni care stau acolo și analizează ce ne place nouă să vedem și ne redirecționează click-urile?
-Nu. Ăsta e un task imposibil de realizat de un utilizator uman. Aici vine partea de ML și explicația de mai sus.
+Nu. Ăsta e un task imposibil de realizat de un utilizator uman. Aici intervine partea de ML și explicația de mai sus.
 
 
 ## Cum este Învățarea Automată diferită de alte discipline?
+Mulți oameni se înșală crezând că Învățarea Automată și Inteligența Artificială sunt termeni sinonimi.
+Mai există și confuzii legate de diferențele dintre Machine Learning și Statistică, sau Deep Learning. Ei bine, dacă tot suntem astăzi la acest capitol, și luăm lucrurile de la zero, haideți să clarificăm puțin situația aici.
 
-
+Prin urmare.. întrebarea zilei (ummm... subcapitolului):
+Cum este Învățarea Automată diferită de...
+* ... Inteligența Artificială?
+* ... Statistică?
+* ... Deep Learning?
 
 
 
