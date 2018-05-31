@@ -18,6 +18,9 @@ Cât de multe căutări credeți că servește Google zilnic?
 Credeți că sunt oameni care stau acolo și analizează ce ne place nouă să vedem și ne redirecționează click-urile?
 Nu. Ăsta e un task imposibil de realizat de un utilizator uman. Aici intervine partea de ML și explicația de mai sus.
 
+O definiție foarte bună, găsim într-un [articol](https://machinelearningmastery.com/basic-concepts-in-machine-learning/) de-al lui Jason Brownlee:
+> Învățarea Autmată este similară grădinăritului: algoritmii sunt ca niște semințe, datele sunt nutrienții, voi sunteți grădinarii, iar programele sunt plantele care răsar.
+
 
 ## Cum este Învățarea Automată diferită de alte discipline?
 Mulți oameni se înșală crezând că Învățarea Automată și Inteligența Artificială sunt termeni sinonimi.
@@ -43,5 +46,11 @@ Relația dintre Inteligență Artificială, Învățare Automată și Rețele Ne
 
 <img align="left" src="https://github.com/codettero/Py-Codette/blob/master/Py4_Artificial_Intelligence/wiki_images/AI_ML_NN(1).png">
 
+## Etapele de realizare a Învățării Automate
+
+## Tipuri de învățare
+
 ## Referințe
 [Machine Learning Basics](https://www.analyticsvidhya.com/blog/2015/06/machine-learning-basics/ )
+[Basic Concepts in Machine Learning](https://machinelearningmastery.com/basic-concepts-in-machine-learning/ )
+[Please Stop Saying Artificial Intelligence is Something Different From Machine Learning](https://hackernoon.com/please-stop-saying-deep-learning-is-something-different-from-machine-learning-5fb2cad09b5f)
