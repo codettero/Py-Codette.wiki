@@ -26,9 +26,11 @@ Mai există și confuzii legate de diferențele dintre Machine Learning și Stat
 Prin urmare.. întrebarea zilei (ummm... subcapitolului):
 Cum este Învățarea Automată diferită de...
 * ... Inteligența Artificială?
-* * Inteligența Artificială se traduce prin **programarea rațiunii** (sau baza de la care pornește luarea de decizii) într-un sistem. Nu vorbim de o formă autentică de inteligență aici. Vorbim de seturi de reguli și de analiza unor posibilități, de cele mai multe ori. **Învățarea Automată este un subdomeniu al Inteligenței Artificiale**, unde se învață din **experiențele anterioare**. Iar aceste experiențe sunt reprezentate de **datele** pe care le pot strânge pentru programul meu. Apoi combinăm aceste rezultate cu **algoritmi **precum **Naive Bayes**, **Logistic Regression** sau **SVM**, ca să ajungem la rezultatele finale. Aceste rezultate finale se referă la construirea unui model, de cele mai multe ori specializat în realizarea unui task. De pildă, modelul meu va avea drept scop să diferențieze câinii de pisici în imagini.
+  * Inteligența Artificială se traduce prin **programarea rațiunii** (sau baza de la care pornește luarea de decizii) într-un sistem. Nu vorbim de o formă autentică de inteligență aici. Vorbim de seturi de reguli și de analiza unor posibilități, de cele mai multe ori. **Învățarea Automată este un subdomeniu al Inteligenței Artificiale**, unde se învață din **experiențele anterioare**. Iar aceste experiențe sunt reprezentate de **datele** pe care le pot strânge pentru programul meu. Apoi combinăm aceste rezultate cu **algoritmi **precum **Naive Bayes**, **Logistic Regression** sau **SVM**, ca să ajungem la rezultatele finale. Aceste rezultate finale se referă la construirea unui model, de cele mai multe ori specializat în realizarea unui task. De pildă, modelul meu va avea drept scop să diferențieze câinii de pisici în imagini.
 
 * ... Statistică?
+  * Într-un domeniu așa complex cum este cel al Învățării Automate, este, desigur loc și pentru teoria probabilităților și alte discipline ce trimit către partea de statistică. Vezi în exemplul diferențierii email-urilor spam vs regular. Aici diferența vine din ideologia și scopurile în care sunt folosite cele două științe. **Statistica **dă mai mult spre partea de **matematică**, pe când zona de **Machine Learning** (Învățare Automată), a avut întotdeauna partea ei de fraternizare cu domeniul **Computer Science-ului**.
+
 * ... Deep Learning?
 
 
