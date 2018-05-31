@@ -66,6 +66,8 @@ Pentru asta **se împart datele în doua submulțimi: training și test**. Propo
 ## Tipuri de învățare
 În funcție de natura datelor pe care le avem la dispoziție și de natura problemei de rezolvat folosind  Machine Learning, vom întâlni următoarele **tipuri de învățare**, pe măsură ce vom experimenta tot mai mult cu Învățarea Automată:
 
+<img align="center" src="https://github.com/codettero/Py-Codette/blob/master/Py4_Artificial_Intelligence/wiki_images/ML_types.png">
+
 1. **Supervizată** Știm și output-ul pe care trebuie să îl livreze modelul ideal pentru fiecare sample din setul de date. De pildă, știm pt sample-ul x dinsetul de date ce o să vrem să vedem la final, dacă modelul nostru a învățat într-adevăr ce trebuia. Noi pe acest tip de învățare ne vom concentra aici, din moment ce suntem la faza de beginners și acesta este **cel mai simplu și mai matur și îndelung studiat tip de învățare**.
 
     Modelele pentru acest tip de învățare sunt **predictive**. Cu alte cuvinte, acestora le dăm de la început toate guideline-urile despre ceea ce trebuie să învețe. Adică vor avea niste **date etichetate** (cel mai probabil "de mână" de către utilizatori umani), și vor ști exact, de pildă în clasificarea de imagini, ce este "câine" si ce este "pisică". Mai ramâne doar să învețe **caracteristici distinctive** pentru fiecare, să-și răspundă întrebării “De ce ar fi considerat cel care a făcut adnotarea datelor că in imaginea asta e un câine și nu o pisică?”. Adică să determine niște **feature-uri specifice**. În cazul imaginilor aceste **atribute** (features) sunt pixelii, formațiunile de pixeli. În cazul clasificării de text sunt cuvintele și ansamblurile de cuvinte, etc.
@@ -80,8 +82,7 @@ Ca și algortimi posibili, avem:
     * Putem folosi acest tip de învățare, de pildă, în zona de retailing, când vrem să aflăm care sunt categoriile de produse pe care tind clienții să le cumpere mai des.
     * Algoritmi posibili: **K-means**
 
-3. **Semi-supervizată** - în datele de training avem câteva output-uri dorite.
-4. **Reinforcement Learning** - este cel mai ambițios tip de învățare și poartă acest nume deoarece există o **recompensă** posibilă în urma unei secvențe de acțiuni.
+3. **Reinforcement Learning** - este cel mai ambițios tip de învățare și poartă acest nume deoarece există o **recompensă** posibilă în urma unei secvențe de acțiuni.
 
     În cazul acestui tip de învățare, algoritmul nostru va lua niște decizii bazându-se pe anumite cerințe specifice task-ului de rezolvat (fie acesta un joc sau ceva orientat către zona de business). Singurul **scop** al algoritmului în **luarea acestor decizii** va fi **maximizarea unei utilități**. Aici vorbim de un **agent** care **acționează** într-un **mediu** la care este expus și în care **se antrenează constant**. Pe măsură ce își îmbunătățește cunoștințele și capătă mai multă experiență, el devine tot mai capabil în rezolvarea problemelor pentru care se află acolo. 
 
