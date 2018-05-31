@@ -29,10 +29,10 @@ Mai există și confuzii legate de diferențele dintre Machine Learning și Stat
 Prin urmare.. întrebarea zilei (ummm... subcapitolului):
 Cum este Învățarea Automată diferită de...
 * ... Inteligența Artificială?
-  * Inteligența Artificială se traduce prin **programarea rațiunii** (sau baza de la care pornește luarea de decizii) într-un sistem. Nu vorbim de o formă autentică de inteligență aici. Vorbim de seturi de reguli și de analiza unor posibilități, de cele mai multe ori. **Învățarea Automată este un subdomeniu al Inteligenței Artificiale**, unde se învață din **experiențele anterioare**. Iar aceste experiențe sunt reprezentate de **datele** pe care le pot strânge pentru programul meu. Apoi combinăm aceste rezultate cu **algoritmi **precum **Naive Bayes**, **Logistic Regression** sau **SVM**, ca să ajungem la rezultatele finale. Aceste rezultate finale se referă la construirea unui model, de cele mai multe ori specializat în realizarea unui task. De pildă, modelul meu va avea drept scop să diferențieze câinii de pisici în imagini.
+  * Inteligența Artificială se traduce prin **programarea rațiunii** (sau baza de la care pornește luarea de decizii) într-un sistem. Nu vorbim de o formă autentică de inteligență aici. Vorbim de seturi de reguli și de analiza unor posibilități, de cele mai multe ori. **Învățarea Automată este un subdomeniu al Inteligenței Artificiale**, unde se învață din **experiențele anterioare**. Iar aceste experiențe sunt reprezentate de **datele** pe care le pot strânge pentru programul meu. Apoi combinăm aceste rezultate cu **algoritmi** precum **Naive Bayes**, **Logistic Regression** sau **SVM**, ca să ajungem la rezultatele finale. Aceste rezultate finale se referă la construirea unui model, de cele mai multe ori specializat în realizarea unui task. De pildă, modelul meu va avea drept scop să diferențieze câinii de pisici în imagini.
 
 * ... Statistică?
-  * Într-un domeniu așa complex cum este cel al Învățării Automate, este, desigur loc și pentru teoria probabilităților și alte discipline ce trimit către partea de statistică. Vezi în exemplul diferențierii email-urilor spam vs regular. Aici diferența vine din ideologia și scopurile în care sunt folosite cele două științe. **Statistica **dă mai mult spre partea de **matematică**, pe când zona de **Machine Learning** (Învățare Automată), a avut întotdeauna partea ei de fraternizare cu domeniul **Computer Science-ului**.
+  * Într-un domeniu așa complex cum este cel al Învățării Automate, este, desigur loc și pentru teoria probabilităților și alte discipline ce trimit către partea de statistică. Vezi în exemplul diferențierii email-urilor spam vs regular. Aici diferența vine din ideologia și scopurile în care sunt folosite cele două științe. **Statistică** dă mai mult spre partea de **matematică**, pe când zona de **Machine Learning** (Învățare Automată), a avut întotdeauna partea ei de fraternizare cu domeniul **Computer Science-ului**.
 
 * ... Deep Learning?
   * Când spunem **Deep Learning**, mergem câțiva pași înaintea a ceea ce face Învățarea Automată. Mai concret,vorbim despre o părticică din zona de Machine Learning: ANNs (**Artificial Neural Networks**). Aici ne ducem un pic către conceptele de funcționare ale creierului uman, ca să facilităm explicarea unor funcții matematice implicate în modelarea rețelei. Un subiect atât de vast își va primi meritatul workshop, în toamnă. Momentan o să rămână focusul pe AI și ML.
@@ -68,15 +68,27 @@ Pentru asta **se împart datele în doua submulțimi: training și test**. Propo
 
 1. **Supervizată** Știm și output-ul pe care trebuie să îl livreze modelul ideal pentru fiecare sample din setul de date. De pildă, știm pt sample-ul x dinsetul de date ce o să vrem să vedem la final, dacă modelul nostru a învățat într-adevăr ce trebuia. Noi pe acest tip de învățare ne vom concentra aici, din moment ce suntem la faza de beginners și acesta este **cel mai simplu și mai matur și îndelung studiat tip de învățare**.
 
-    Modelele pentru acest tip de învățare sunt **predictive**. Cu alte cuvinte, acestora le dăm de la început toate guideline-urile despre ceea ce trebuie să învețe. Adică vor avea niste **date etichetate** (cel mai probabil "de mână" de către utilizatori umani), și vor ști exact, de pildă în clasificarea de imagini, ce este "câine" si ce este "pisică". Mai ramâne doar să învețe **caracteristici distinctive** pentru fiecare, să-și răspundă întrebării “De ce ar fi considerat cel care a făcut adnotarea datelor că in imaginea asta e un câine și nu o pisică?”. Adică să determine niște **feature-uri specifice**. În cazul imaginilor aceste **atribute **(features) sunt pixelii, formațiunile de pixeli. În cazul clasificării de text sunt cuvintele și ansamblurile de cuvinte, etc.
+    Modelele pentru acest tip de învățare sunt **predictive**. Cu alte cuvinte, acestora le dăm de la început toate guideline-urile despre ceea ce trebuie să învețe. Adică vor avea niste **date etichetate** (cel mai probabil "de mână" de către utilizatori umani), și vor ști exact, de pildă în clasificarea de imagini, ce este "câine" si ce este "pisică". Mai ramâne doar să învețe **caracteristici distinctive** pentru fiecare, să-și răspundă întrebării “De ce ar fi considerat cel care a făcut adnotarea datelor că in imaginea asta e un câine și nu o pisică?”. Adică să determine niște **feature-uri specifice**. În cazul imaginilor aceste **atribute** (features) sunt pixelii, formațiunile de pixeli. În cazul clasificării de text sunt cuvintele și ansamblurile de cuvinte, etc.
 Ca și algortimi posibili, avem:
     * Decision Trees
     * Naive Bayes
     * Regression
 
-2. **Nesupervizată** - în datele de training nu avem deloc exemple de outputs dorite.
+2. **Nesupervizată** - în datele de training nu avem deloc exemple de outputs dorite. Aici vedem cam cum acționează modelele descriptive și care e scopul lor:
+    * Nu avem un target fix setat
+    * Nu avem features mai importante decât celelalte
+    * Putem folosi acest tip de învățare, de pildă, în zona de retailing, când vrem să aflăm care sunt categoriile de produse pe care tind clienții să le cumpere mai des.
+    * Algoritmi posibili: **K-means**
+
 3. **Semi-supervizată** - în datele de training avem câteva output-uri dorite.
-4. **Reinforcement Learning** - este cel mai ambițios tip de învățare și poartă acest nume deoarece există o **recompensă **posibilă în urma unei secvențe de acțiuni.
+4. **Reinforcement Learning** - este cel mai ambițios tip de învățare și poartă acest nume deoarece există o **recompensă** posibilă în urma unei secvențe de acțiuni.
+
+    În cazul acestui tip de învățare, algoritmul nostru va lua niște decizii bazându-se pe anumite cerințe specifice task-ului de rezolvat (fie acesta un joc sau ceva orientat către zona de business). Singurul **scop** al algoritmului în **luarea acestor decizii** va fi **maximizarea unei utilități**. Aici vorbim de un **agent** care **acționează** într-un **mediu** la care este expus și în care **se antrenează constant**. Pe măsură ce își îmbunătățește cunoștințele și capătă mai multă experiență, el devine tot mai capabil în rezolvarea problemelor pentru care se află acolo. 
+
+    Gândiți-vă la un joc de x&0 sau șah. Aici **nu ne mai trebuie prea multă implicare din partea utilizatorului uman** pentru adnotare de date sau ghidarea agentului, căci acesta **învață din expriență**. În plus, se poate porni chiar și de la o stare random, dacă știm ce vrem să îmbunătățim, până la urmă se va ajunge la genul ăla de cunoaștere a task-ului din partea agentului.
+
+    O **utilizare** comună pentru reinforcement learning se poate studia în **mașinile autonome** care circulă deja de ceva vreme.
+ 
 
 ## Referințe
 [Machine Learning Basics](https://www.analyticsvidhya.com/blog/2015/06/machine-learning-basics/ )
