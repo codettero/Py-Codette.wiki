@@ -78,7 +78,8 @@ Dar, oare… de la ce vine **Intelligence**? Ce înseamnă asta pentru un specia
 > The ability of a system to **calculate**, **reason**, **perceive relationships and analogies**, **learn** from experience, **store** and **retrieve** information from memory, **solve problems**, **comprehend** complex ideas, **use natural language fluently**, **classify**, **generalize**, and **adapt** to new situations.
 
 Câteva componente ale inteligenței, așa cum am definit-o aici, le regăsim în imaginea de mai jos, preluată din [acest tutorial](https://www.tutorialspoint.com/artificial_intelligence/artificial_intelligent_systems.htm).
-<img align="left" src="https://github.com/codettero/Py-Codette/blob/master/Py4_Artificial_Intelligence/wiki_images/intelligence.jpg">
+
+<img align="center" src="https://github.com/codettero/Py-Codette/blob/master/Py4_Artificial_Intelligence/wiki_images/intelligence.jpg">
 
 Astfel, un program care conține tehnici de AI:
 * va fi făcut să rezolve probleme cu **grad mare de generalitate**, spre deosebire de unul fără AI, specializat pe un anumit tip de probleme.
