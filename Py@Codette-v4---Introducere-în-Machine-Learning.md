@@ -26,6 +26,8 @@ Mai există și confuzii legate de diferențele dintre Machine Learning și Stat
 Prin urmare.. întrebarea zilei (ummm... subcapitolului):
 Cum este Învățarea Automată diferită de...
 * ... Inteligența Artificială?
+* * Inteligența Artificială se traduce prin **programarea rațiunii** (sau baza de la care pornește luarea de decizii) într-un sistem. Nu vorbim de o formă autentică de inteligență aici. Vorbim de seturi de reguli și de analiza unor posibilități, de cele mai multe ori. **Învățarea Automată este un subdomeniu al Inteligenței Artificiale**, unde se învață din **experiențele anterioare**. Iar aceste experiențe sunt reprezentate de **datele** pe care le pot strânge pentru programul meu. Apoi combinăm aceste rezultate cu **algoritmi **precum **Naive Bayes**, **Logistic Regression** sau **SVM**, ca să ajungem la rezultatele finale. Aceste rezultate finale se referă la construirea unui model, de cele mai multe ori specializat în realizarea unui task. De pildă, modelul meu va avea drept scop să diferențieze câinii de pisici în imagini.
+
 * ... Statistică?
 * ... Deep Learning?
 
