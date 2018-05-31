@@ -89,7 +89,16 @@ Ca și algortimi posibili, avem:
     Gândiți-vă la un joc de x&0 sau șah. Aici **nu ne mai trebuie prea multă implicare din partea utilizatorului uman** pentru adnotare de date sau ghidarea agentului, căci acesta **învață din expriență**. În plus, se poate porni chiar și de la o stare random, dacă știm ce vrem să îmbunătățim, până la urmă se va ajunge la genul ăla de cunoaștere a task-ului din partea agentului.
 
     O **utilizare** comună pentru reinforcement learning se poate studia în **mașinile autonome** care circulă deja de ceva vreme.
- 
+
+## Aplicații ale Învățării Automate
+1. **Banking & Financial Services** - pe baza unor răspunsuri standardizate, se poate construi un model care să prezică ce clienți au o probabilitate mai mare de a-și plăti datoriile și facturile.
+2. **Medicină** - diagnosticarea cancerului sau altor boli greu de vindecat, bazat pe simptomele pacienților.
+3. **Retail** - identificarea rapidă a produselor care se vând mai frecvent de acelea mai putin populare. Ajută retailerii să decidă ce să păstreze pe stoc.
+4. **Web search** - ranking page bazat pe ceea ce ai o probabilitate mai mare să dai click.
+5. **Explorarea Spațiului** - space probes and radio astronomy.
+6. **Robotică** - handle-uirea nesiguranței în medii noi. Autonomous. Self-driving car.
+7. **Extragere de Informații** - Interogarea bazelor de date ale internetului.
+8. **Rețele de Socializare** - Date despre relații și preferințe. Folosim Machine Learning ca să extragem valoarea acestor date.
 
 ## Referințe
 [Machine Learning Basics](https://www.analyticsvidhya.com/blog/2015/06/machine-learning-basics/ )
