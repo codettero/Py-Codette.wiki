@@ -29,7 +29,8 @@ Adevărul este că, IA-ul vine ca o soluție ieftină la **automatizarea unor mu
 Trebuie să încercăm să vedem beneficiile acestui domeniu și să ne gândim că el face pentru industrie ce a făcut invenția mașinilor pentru transport: înlocuirea cailor cu mașini, apoi apariția camioanelor, etc. Să nu vorbim prea devreme și să nu fim prea reticenți. Desigur că va fi și un impact negativ asupra societății. Asta se întâmplă la trecerea dintr-o eră tehnologică la alta în general. Dar câte beneficii anunță să aducă… just think about it.
 
 ### De ce e acum un timp potrivit pentru înflorirea AI?
-<img align="left" src="https://qz.com/wp-content/uploads/2017/08/image_classification_004-1.png?w=650">
+
+<img align="center" src="https://qz.com/wp-content/uploads/2017/08/image_classification_004-1.png?w=650">
 
 Nu s-a văzut foarte mult potențial acum 20, 30, 40 de ani, etc, deși multe idei pe care le folosim în zona de AI nu sunt noi, ele datează **din urmă cu 50-60 de ani**.
 Asta s-a întâmplat pentru că ne lipsea **puterea hardware** de a procesa cantitatea de date de care aveam nevoie pentru a antrena un AI. Mai mult decât atât, **ne lipseau aceste date** și **modalitățile de a le colecta** în cantitățile la care avem acces astăzi.
