@@ -9,6 +9,8 @@ Dacă vă zic că:
 
 ... s-ar putea să vă uitați câș. Dar hai să începem în același mod în care Kunal Jain și-a început [experimentul](https://www.analyticsvidhya.com/blog/2015/06/machine-learning-basics/)de a învăța un grup de oameni complet străini de acest domeniu, cam cu ce s-ar mânca el:
 
+https://github.com/codettero/Py-Codette/blob/master/Py4_Artificial_Intelligence/wiki_images/AI_ML_NN(1).png
+
 Ce se întâmplă când căutăm pe Google?
 
 Cum știe Google să ne dea chestii apropiate de ce am vrea noi să găsim, conform căutării și intereselor noastre?
