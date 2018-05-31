@@ -39,5 +39,8 @@ Cum este Învățarea Automată diferită de...
   * Kunal Jain o spune foarte bine:
   * > Teaching someone how to dance is Machine Learning. And using someone to find best dance centers in the city is Data Mining. 
 
+Relația dintre Inteligență Artificială, Învățare Automată și Rețele Neurale, o vedem și în imaginea de mai jos.
+
+
 ## Referințe
 [Machine Learning Basics](https://www.analyticsvidhya.com/blog/2015/06/machine-learning-basics/ )
