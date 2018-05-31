@@ -52,5 +52,7 @@ Relația dintre Inteligență Artificială, Învățare Automată și Rețele Ne
 
 ## Referințe
 [Machine Learning Basics](https://www.analyticsvidhya.com/blog/2015/06/machine-learning-basics/ )
+
 [Basic Concepts in Machine Learning](https://machinelearningmastery.com/basic-concepts-in-machine-learning/ )
+
 [Please Stop Saying Artificial Intelligence is Something Different From Machine Learning](https://hackernoon.com/please-stop-saying-deep-learning-is-something-different-from-machine-learning-5fb2cad09b5f)
