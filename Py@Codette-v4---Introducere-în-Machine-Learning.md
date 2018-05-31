@@ -32,8 +32,9 @@ Cum este Învățarea Automată diferită de...
   * Într-un domeniu așa complex cum este cel al Învățării Automate, este, desigur loc și pentru teoria probabilităților și alte discipline ce trimit către partea de statistică. Vezi în exemplul diferențierii email-urilor spam vs regular. Aici diferența vine din ideologia și scopurile în care sunt folosite cele două științe. **Statistica **dă mai mult spre partea de **matematică**, pe când zona de **Machine Learning** (Învățare Automată), a avut întotdeauna partea ei de fraternizare cu domeniul **Computer Science-ului**.
 
 * ... Deep Learning?
+  * Când spunem **Deep Learning**, mergem câțiva pași înaintea a ceea ce face Învățarea Automată. Mai concret,vorbim despre o părticică din zona de Machine Learning: ANNs (**Artificial Neural Networks**). Aici ne ducem un pic către conceptele de funcționare ale creierului uman, ca să facilităm explicarea unor funcții matematice implicate în modelarea rețelei. Un subiect atât de vast își va primi meritatul workshop, în toamnă. Momentan o să rămână focusul pe AI și ML.
 
-
-
+* ... Data Mining?
+  * Haideți să luăm un exemplu mai vizual.
 ## Referințe
 [Machine Learning Basics](https://www.analyticsvidhya.com/blog/2015/06/machine-learning-basics/ )
