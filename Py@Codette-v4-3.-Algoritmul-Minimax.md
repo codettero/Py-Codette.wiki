@@ -25,12 +25,6 @@ Când bot-ul nostru simulează un joc până la final și joacă ca el însuși,
 
 Atunci când bot-ul de pe ramura de min din simulare, spunem că aici el se pune în pantofii adversarului și vom alege mutările cu utilitate minimă.
 
-Ca și pași pentru MiniMax, putem să ne gândim la o funcție recursivă care face următoarele:
-* Returnează o valoare din mulțimea (+10, 0, -10) dacă o stare terminală a fost atinsă
-* Mergi prin căsuțele goale de pe tablă (stările disponibile)
-* Cheamă funcția minimax pentru fiecare stare disponibilă (recursion)
-* Evaluează valorile returnate de apelurile funcției
-* Returnează cea mai bună valoare.
 
 ## Referințe
 [Breadth First Search and Depth First Search](https://courses.csail.mit.edu/6.006/spring11/rec/rec12.pdf)
