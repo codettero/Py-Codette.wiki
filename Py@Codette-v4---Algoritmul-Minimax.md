@@ -1,0 +1,18 @@
+# Algoritmul Minimax
+
+## Despre Minimax 
+Minimax este un algoritm aplicabil în **teoria jocurilor**, adică în probleme de **decision making**. Asta-l face să aibă treabă cu zona de AI. În rest, putem să vedem Minimax, mai degrabă ca pe o **aplicație a Breadth First Search**. (Poți citi [aici](https://courses.csail.mit.edu/6.006/spring11/rec/rec12.pdf) mai multe despre asta).
+
+Minimax este cel mai popular algoritm pentru jocuri cu o tablă de joc  bazate pe mutat pe rând. Deși extrem de potrivit pentru jocurile în care **cunoaștem perfect regulile**, s-ar putea totuși ca pentru jocuri ca și GO, unde **factorul de ramificare este mare**, să nu vrem să folosim Minimax.
+
+Ca și **aplicabilitate**, putem spune că Minimax se mulează foarte bine pe jocurile bazate pe rând, cu doi jucători, eventual zero-sum games (adică dacă adun scorurile celor doi playeri, ajung la zero = cât câștigă un jucător, atât pierde celălalt, sau au egalitate la zero). O explicație mai pe larg despre zero-sum games, avem [aici](https://whatis.techtarget.com/definition/zero-sum-game).
+
+**Fun fact**: Primul AI care să fi bătut la șah un campion mondial a fost Deep Blue, în anul 1997. Și [ghiciți ce algoritm folosea](http://stanford.edu/~cpiech/cs221/apps/deepBlue.html)... O să vă scutesc de efort :))  și o să vă spun că Minimax. Deci merită studiat și înțeles acest algoritm. Mai ales că este și destul de simpluț.
+
+Scop: de găsit cea mai bună mutare pt player-ul nostru. Cum facem asta? Păi avem nevoie de un scor. Dar nu obținem acest scor până abia la frunze. Deci trebuie să mergem recursiv până acolo: jucăm alternând rândul nostru cu rândul adversarului, până se termină jocul și avem un scor disponibil, apoi îi facem backpropagation acestuia.
+
+
+## Referințe
+[Breadth First Search and Depth First Search](https://courses.csail.mit.edu/6.006/spring11/rec/rec12.pdf)
+[Zero Sum Game](https://whatis.techtarget.com/definition/zero-sum-game)
+[Deep Blue](http://stanford.edu/~cpiech/cs221/apps/deepBlue.html)
