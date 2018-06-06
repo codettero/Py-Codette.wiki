@@ -1,15 +1,13 @@
 # Algoritmul Minimax
 
-Pentru a patra ediție Py@Codette, ne-am gândit să explorăm puțin, la beginner level, atât un domeniu vast de cercetare pentru AI, și anume partea de Game Theory, cât și un subdomeniu din AI, zona de Machine Learning, mai concret, partea de învățare supervizată îndreptată către Natural Language Processing.
+Pentru a patra ediție Py@Codette, ne-am gândit să explorăm puțin, la nivel de începători, atât un domeniu vast de cercetare pentru AI, și anume partea de Teoria Jocurilor, cât și un subdomeniu din AI, zona de Machine Learning, mai concret, partea de învățare supervizată îndreptată către Natural Language Processing.
 
 În secțiunea aceasta ne concentrăm pe partea de game programming, mai exact un joc de x&0 pentru care construim un mod "Play against computer", în care computer-ul este capabil să vadă cu muulți pași înainte (chiar să prevadă cum se va termina jocul în funcție de mutarea pe care o alege). Vom face asta folosind algoritmul Minimax și vom vedea apoi o mare îmbunătățire pe care o putem aduce acestuia așa încât să reducem timpul de "gândire" al bot-ului programat.
-
-MiniMax este un algoritm ce ține de partea de "problem solving". Nu putem spune că realizează tocmai cele mai înalte scopuri din zona de AI, dar pentru probleme de tipul celor din jocuri, unde avem niște reguli bine stabilite și cunoaștem care este starea "cea mai convenabilă" de finalizare a jocului, MiniMax poate fi soluția.
 
 ## Despre Minimax 
 Minimax este un algoritm aplicabil în **teoria jocurilor**, adică în probleme de **decision making**. Asta-l face să aibă treabă cu zona de AI. În rest, putem să vedem Minimax, mai degrabă ca pe o **aplicație a Breadth First Search**. (Poți citi [aici](https://courses.csail.mit.edu/6.006/spring11/rec/rec12.pdf) mai multe despre asta).
 
-Minimax este cel mai popular algoritm pentru jocuri cu o tablă de joc  bazate pe mutat pe rând. Deși extrem de potrivit pentru jocurile în care **cunoaștem perfect regulile**, s-ar putea totuși ca pentru jocuri ca și GO, unde **factorul de ramificare este mare**, să nu vrem să folosim Minimax.
+Minimax este cel mai popular algoritm pentru jocuri cu o tablă pe care se joacă, și în care jucătorii mută pe rând. Deși extrem de potrivit pentru jocurile în care **cunoaștem perfect regulile**, s-ar putea totuși ca pentru jocuri ca și GO, unde **factorul de ramificare este mare**, să nu vrem să folosim Minimax. Nu putem spune că realizează tocmai cele mai înalte scopuri din zona de AI, dar pentru probleme de tipul celor din jocuri, unde avem niște reguli bine stabilite și cunoaștem care este starea "cea mai convenabilă" de finalizare a jocului, Minimax poate fi soluția.
 
 Ca și **aplicabilitate**, putem spune că Minimax se mulează foarte bine pe jocurile bazate pe rând, cu doi jucători, eventual zero-sum games (adică dacă adun scorurile celor doi playeri, ajung la zero = cât câștigă un jucător, atât pierde celălalt, sau au egalitate la zero). O explicație mai pe larg despre zero-sum games, avem [aici](https://whatis.techtarget.com/definition/zero-sum-game).
 
@@ -24,6 +22,21 @@ Ce face acest algoritm este să aplice aceeași logică pe care ar aplica-o și 
 Când bot-ul nostru simulează un joc până la final și joacă ca el însuși, pornește de la o utilitate inițializată la un nr foarte mic și tot face mutări uitându-se la utilități și păstrând doar acea mutare care are utilitate maximă.
 
 Atunci când bot-ul este pe ramura de min din simulare, spunem că aici el se pune în pantofii adversarului și vom alege mutările cu utilitate minimă.
+
+## X & 0
+### Ce facem atunci când jucăm x&0?
+Ne uităm oare doar la mutarea curentă? Eu aș zice că dacă avem un dram de înțelepciune ne uităm câțiva pași înainte. Vrem să ne jucăm x&0 cu un adversar pe măsură. Și ce modalitate mai fun, dacă nu să ne construim un AI care să facă ce ar face orice player uman într-un așa joc: o căutare prin **spațiul stărilor**, printr-un **game tree** apoi să determine dacă o mutare ar aduce un rezultat favorabil sau nu.
+
+> A state space is the set of states reachable from the initial state by any sequence of actions.
+Rusell and Norvig
+
+Pentru un X&0 de exemplu, **starea inițială** este felul cum arată grila la începutul jocului.
+Adică o matrice 3x3 cu pătrățelele necompletate.
+
+După fiecare **mutare**, trecem într-o **nouă stare** (board-ul arată diferit).
+**Stările reachable/posibile** care construiesc acest spațiu al stărilor sunt acelea în care putem ajunge urmând o **secvență de acțiuni** (mutări) conforme cu **regulile jocului**.
+
+Vedem cum avem aici un **arbore parțial** pt X&0. Așa ne facem noi AI-ul să simuleze jocuri la fiecare mutare și să determine cam care ar fi **scorul** obținut de fiecare dată. În funcție de asta, el va alege mutarea cea mai convenabilă.
 
 
 ## Referințe
