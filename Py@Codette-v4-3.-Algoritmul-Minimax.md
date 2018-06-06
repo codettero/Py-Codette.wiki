@@ -17,7 +17,20 @@ Ca și **aplicabilitate**, putem spune că Minimax se mulează foarte bine pe jo
 
 **Scopul** este să găsim, într-o stare dată (a se citi dată fiind configurația curentă a board-ului), **cea mai bună mutare** pt player-ul nostru. Ca să putem compara mutări, avem nevoie de un scor. Dar în zero-sum games (căci pe asta vom lucra noi astăzi), nu obținem acest scor până abia la frunze. Deci trebuie să mergem **recursiv** până acolo: simulăm un curs al jocului alternând rândul nostru cu rândul adversarului, până se termină jocul și avem un scor disponibil, apoi îi facem **backpropagation** acestuia, către rădăcină.
 
+## Cum funcționează Minimax?
 
+Ce face acest algoritm este să aplice aceeași logică pe care ar aplica-o și un utilizator uman. Pentru că adevărul este că noi nu ne uităm un pas înainte când jucăm șah sau x&0 (de exemplu).  Ne facem un scenariu și ne uităm câțiva pași înainte. Ei bine, pentru un computer, treaba asta cu uitatul înainte se poate face mult mai rapid. Iar minimax-ul duce la extrem totul, uitându-se la **toate scenariile posibile începând din starea curentă**, și până la finalul jocului. Minimax știe exact ce mutare să facă la un moment dat pentru a nu ajunge la un rezultat defavorabil lui. Pentru asta, el se pune și "în pantofii adversarului". Astfel în arborele acela de stări pe care el și-l construiește la fiecare nouă mutare, pe nivelul de max va juca el și va alege acțiuni care să-i maximizeze starea, pe nivelurile de min, va juca precum ar fi oponentul lui și va încerca să-și scadă scorul. Astfel el vede unde-l duce fiecare mutare, din punctul de vedere al finalului de joc. Și de aceea cu un bot ce implementează MiniMax poți să faci cel mult "egal" tu, ca utilizator uman.
+
+Când bot-ul nostru simulează un joc până la final și joacă ca el însuși, pornește de la o utilitate inițializată la un nr foarte mic și tot face mutări uitându-se la utilități și păstrând doar acea mutare care are utilitate maximă.
+
+Atunci când bot-ul de pe ramura de min din simulare, spunem că aici el se pune în pantofii adversarului și vom alege mutările cu utilitate minimă.
+
+Ca și pași pentru MiniMax, putem să ne gândim la o funcție recursivă care face următoarele:
+* Returnează o valoare din mulțimea (+10, 0, -10) dacă o stare terminală a fost atinsă
+* Mergi prin căsuțele goale de pe tablă (stările disponibile)
+* Cheamă funcția minimax pentru fiecare stare disponibilă (recursion)
+* Evaluează valorile returnate de apelurile funcției
+* Returnează cea mai bună valoare.
 
 ## Referințe
 [Breadth First Search and Depth First Search](https://courses.csail.mit.edu/6.006/spring11/rec/rec12.pdf)
