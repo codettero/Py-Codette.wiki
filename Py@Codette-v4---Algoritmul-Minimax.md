@@ -14,5 +14,7 @@ Scop: de găsit cea mai bună mutare pt player-ul nostru. Cum facem asta? Păi a
 
 ## Referințe
 [Breadth First Search and Depth First Search](https://courses.csail.mit.edu/6.006/spring11/rec/rec12.pdf)
+
 [Zero Sum Game](https://whatis.techtarget.com/definition/zero-sum-game)
+
 [Deep Blue](http://stanford.edu/~cpiech/cs221/apps/deepBlue.html)
