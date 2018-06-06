@@ -1,9 +1,11 @@
 # Algoritmul Minimax
 
+Pentru a patra ediție Py@Codette, ne-am gândit să explorăm puțin, la beginner level, atât un domeniu vast de cercetare pentru AI, și anume partea de Game Theory, cât și un subdomeniu din AI, zona de Machine Learning, mai concret, partea de învățare supervizată îndreptată către Natural Language Processing.
+
+MiniMax este un algoritm ce ține de partea de "problem solving". Nu putem spune că realizeză tocmai cele mai înalte scopuri din zona de AI, dar pentru probleme de tipul celor din jocuri, unde avem niște reguli bine stabilite și cunoaștem care este starea "cea mai convenabilă" de finalizare a jocului, MiniMax poate fi soluția.
+
 ## Despre Minimax 
 Minimax este un algoritm aplicabil în **teoria jocurilor**, adică în probleme de **decision making**. Asta-l face să aibă treabă cu zona de AI. În rest, putem să vedem Minimax, mai degrabă ca pe o **aplicație a Breadth First Search**. (Poți citi [aici](https://courses.csail.mit.edu/6.006/spring11/rec/rec12.pdf) mai multe despre asta).
-
-Ca să completez și susțin ideea de mai sus, o să repet: MiniMax este un algoritm ce ține de partea de "problem solving". Nu putem spune că realizeză tocmai cele mai înalte scopuri din zona de AI, dar pentru probleme de tipul celor din jocuri, unde avem niște reguli bine stabilite și cunoaștem care este starea "cea mai convenabilă" de finalizare a jocului, MiniMax poate fi soluția.
 
 Minimax este cel mai popular algoritm pentru jocuri cu o tablă de joc  bazate pe mutat pe rând. Deși extrem de potrivit pentru jocurile în care **cunoaștem perfect regulile**, s-ar putea totuși ca pentru jocuri ca și GO, unde **factorul de ramificare este mare**, să nu vrem să folosim Minimax.
 
