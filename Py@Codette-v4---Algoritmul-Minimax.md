@@ -9,7 +9,7 @@ Ca și **aplicabilitate**, putem spune că Minimax se mulează foarte bine pe jo
 
 **Fun fact**: Primul AI care să fi bătut la șah un campion mondial a fost Deep Blue, în anul 1997. Și [ghiciți ce algoritm folosea](http://stanford.edu/~cpiech/cs221/apps/deepBlue.html)... O să vă scutesc de efort :))  și o să vă spun că Minimax. Deci merită studiat și înțeles acest algoritm. Mai ales că este și destul de simpluț.
 
-Scop: de găsit cea mai bună mutare pt player-ul nostru. Cum facem asta? Păi avem nevoie de un scor. Dar nu obținem acest scor până abia la frunze. Deci trebuie să mergem recursiv până acolo: jucăm alternând rândul nostru cu rândul adversarului, până se termină jocul și avem un scor disponibil, apoi îi facem backpropagation acestuia.
+**Scopul** este să găsim, într-o stare dată (a se citi dată fiind configurația curentă a board-ului), **cea mai bună mutare** pt player-ul nostru. Ca să putem compara mutări, avem nevoie de un scor. Dar în zero-sum games (căci pe asta vom lucra noi astăzi), nu obținem acest scor până abia la frunze. Deci trebuie să mergem **recursiv** până acolo: simulăm un curs al jocului alternând rândul nostru cu rândul adversarului, până se termină jocul și avem un scor disponibil, apoi îi facem **backpropagation** acestuia, către rădăcină.
 
 
 ## Referințe
