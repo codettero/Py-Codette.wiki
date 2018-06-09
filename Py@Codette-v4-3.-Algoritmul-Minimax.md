@@ -36,7 +36,36 @@ Adică o matrice 3x3 cu pătrățelele necompletate.
 După fiecare **mutare**, trecem într-o **nouă stare** (board-ul arată diferit).
 **Stările reachable/posibile** care construiesc acest spațiu al stărilor sunt acelea în care putem ajunge urmând o **secvență de acțiuni** (mutări) conforme cu **regulile jocului**.
 
-Vedem cum avem aici un **arbore parțial** pt X&0. Așa ne facem noi AI-ul să simuleze jocuri la fiecare mutare și să determine cam care ar fi **scorul** obținut de fiecare dată. În funcție de asta, el va alege mutarea cea mai convenabilă.
+Vedem mai jos un **arbore parțial** pt X&0. Așa ne facem noi AI-ul să simuleze jocuri la fiecare mutare și să determine cam care ar fi **scorul** obținut de fiecare dată. În funcție de asta, el va alege mutarea cea mai convenabilă.
+
+![Arbore Parțial pentru X&0](https://github.com/codettero/Py-Codette/blob/master/Py4_Artificial_Intelligence/wiki_images/tic_tac_toe.png)
+
+### Minimax aplicat pe X&0
+O să vorbim puțin despre ce ne-ar fi necesar pentru a implementa un AI care să joace X&0, folosind algoritmul Minimax. Ca și pași, putem să ne gândim la o **funcție recursivă** care face următoarele:
+1. Returnează o valoare din mulțimea **(+10, 0, -10)** dacă o **stare terminală** a fost atinsă.
+2. Merge prin căsuțele goale de pe tablă (**stările disponibile**)
+3. Cheamă **funcția minimax** pentru fiecare stare disponibilă (recursion)
+4. **Evaluează** valorile returnate de apelurile funcției
+5. Returnează **cea mai bună valoare**. Asta înseamnă că noi o să alegem acțiunea cu cel mai mare scor posibil.
+
+Detalii de implementare:
+- Ne ținem starea (tabla) ca pe un **dicționar de poziții** pe tablă drept cheie și simbol ca și valoare: 
+  - “ “ - dacă am liber în căsuță
+  - “X” sau “0”
+- Ne trebuie două funcții care să **verifice finalizarea jocului**:
+  - **check_win**: caută configurații câștigătoare pe tablă "3 in a row".
+  - **check_tie**: ne spune dacă nu mai există căsuțe disponibile.
+
+Mai jos avem o exemplificare vizuală despre cum funcționează Minimax, în context de X&0.
+![Minimax aplicat pe X&0](https://github.com/codettero/Py-Codette/blob/master/Py4_Artificial_Intelligence/wiki_images/Tic-Tac-Toe_Minimax.png)
+
+---
+
+**NOTĂ**
+    De reținut că în cazul Minimax la X&0, vorbim de recursivitate și vorbim de propagarea înapoi dinspre frunze spre rădăcină a utilității stărilor. Deci trebuie ajuns într-o stare terminală ca să putem vorbi despre a cunoaște utilitățile stărilor ce au precedat-o pe un subarbore dat.
+
+
+---
 
 
 ## Referințe
