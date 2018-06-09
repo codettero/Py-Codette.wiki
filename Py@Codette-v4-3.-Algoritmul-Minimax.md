@@ -146,7 +146,7 @@ Dacă aplicăm Alpha-Beta Prunning unui Minimax standard, ne va returna aceleaș
 
 Mai jos avem o reprezentare grafică preluată de [aici](https://www.ntu.edu.sg/home/ehchua/programming/java/JavaGame_TicTacToe_AI.html), care ilustrează foarte bine cam cum se întâmplă tăierile în Alpha-Beta:
 
-[Minimax with Alpha Beta Prunning for Tic-Tac-Toe](https://github.com/codettero/Py-Codette/blob/master/Py4_Artificial_Intelligence/wiki_images/GameTTT_alphabeta.png)
+![Minimax with Alpha Beta Prunning for Tic-Tac-Toe](https://github.com/codettero/Py-Codette/blob/master/Py4_Artificial_Intelligence/wiki_images/GameTTT_alphabeta.png)
 
 Se inițializează score-urile la cazul cel mai nasol:
 - alpha = -inf
@@ -165,17 +165,25 @@ evaluate (node, alpha, beta)
      if node is a minimizing node
         for each child of node
             beta = min (beta, evaluate (child, alpha, beta))
-            if beta &lt;= alpha
+            if beta <= alpha
                 return beta
             return beta
      if node is a maximizing node
         for each child of node
             alpha = max (alpha, evaluate (child, alpha, beta))
-            if beta &lt;= alpha
+            if beta <= alpha
                 return alpha
             return alpha
 
 ~~~~
+
+Alpha-beta pruning caută să reducă numărul de noduri de evaluat în arborele de căutare construit de Minimax. De exemplu, în **tăierea alpha**, de vreme ce nodul D returnează 1, nodul C (MIN) nu poate să fie mai mult de 1. Dar nodul B este 4. Nu e nevoie să ne mai uităm la ceilalți copii ai nodului C, de vreme ce nodul A o să aleagă oricum B în defavoarea lui C.
+
+În acest algoritm, așa cum am menționat și mai sus, avem nevoie de doi parametri: 
+- **alpha** - valoare care ține cea mai bună valoare MAX găsită pe un nod MAX; 
+- **beta** - valoare care ține cea mai bună valoare MIN găsită pe un nod MIN. 
+
+Cum am zis, copii rămași pentru evaluare pot să fie abandonați dacă alpha ≥ beta, atât pentru tăierea alpha cât și pentru beta. Alpha și beta sunt inițializați la -∞ și +∞ respectiv.
 
 ## Referințe
 [Breadth First Search and Depth First Search](https://courses.csail.mit.edu/6.006/spring11/rec/rec12.pdf)
@@ -196,7 +204,8 @@ evaluate (node, alpha, beta)
 
 [Tic-Tac-Toe - Understanding the Minimax Algorithm](https://www.neverstopbuilding.com/blog/2013/12/13/tic-tac-toe-understanding-the-minimax-algorithm13)
 
-
 [Java Graphics Tutorial.
 Case Study on Tic-Tac-Toe Part 2: With AI.
 ](https://www.ntu.edu.sg/home/ehchua/programming/java/JavaGame_TicTacToe_AI.html)
+
+[Alpha-beta pruning](https://en.wikipedia.org/wiki/Alpha%E2%80%93beta_pruning)
