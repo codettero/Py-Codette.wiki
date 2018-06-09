@@ -137,6 +137,45 @@ Poate părea mult, dar să luăm ca termen de comparație ce se întâmplă la �
 
 Prin urmare, se înțelege (sper eu) de ce folosim MiniMax ca și algoritm, mai ales pentru că este destul de fezabil să căutăm prin Game Tree în cazul MiniMax. 
 
+## Algoritmul Minimax cu Alpha-Beta Prunning
+Am spus mai sus că în cazul X&0 nu este vorba tocmai despre o explozie de stări, fiind un joc mai micuț. Totuși este extrem de ineficient să lăsăm algoritmul să exploreze tot spațiul stărilor, când el deja și-a găsit o mutare optimă.
+Prin urmare, o să optimizăm aici folosind Alpha-Beta Prunning.
+Acest nou algoritm se rezumă la următoarea explicație: aplicăm Minimax și o să obținem tot mutarea care să dea rezultate optime, doar că **nu mai generăm tot arborele**.
+
+Dacă aplicăm Alpha-Beta Prunning unui Minimax standard, ne va returna aceleași mutări ca și acesta, dar **tăind** acele ramuri care nu au cum să afecteze decizia finală. Altfel spus, dacă am găsit un maxim pe ramura curentă, nu ne ducem să mai explorăm și ceilalți subarbori.
+
+Mai jos avem o reprezentare grafică preluată de [aici](https://www.ntu.edu.sg/home/ehchua/programming/java/JavaGame_TicTacToe_AI.html), care ilustrează foarte bine cam cum se întâmplă tăierile în Alpha-Beta:
+
+[Minimax with Alpha Beta Prunning for Tic-Tac-Toe](https://github.com/codettero/Py-Codette/blob/master/Py4_Artificial_Intelligence/wiki_images/GameTTT_alphabeta.png)
+
+Se inițializează score-urile la cazul cel mai nasol:
+- alpha = -inf
+- beta = inf
+
+Aici, tăierea ALPHA se întâmplă pe ramura MAX, iar BETA pe MIN.
+Condiția de a face prune: **alpha >= beta**.
+
+**Pseudocod**:
+
+~~~~
+
+evaluate (node, alpha, beta)
+     if node is a leaf
+        return the utility value of node
+     if node is a minimizing node
+        for each child of node
+            beta = min (beta, evaluate (child, alpha, beta))
+            if beta &lt;= alpha
+                return beta
+            return beta
+     if node is a maximizing node
+        for each child of node
+            alpha = max (alpha, evaluate (child, alpha, beta))
+            if beta &lt;= alpha
+                return alpha
+            return alpha
+
+~~~~
 
 ## Referințe
 [Breadth First Search and Depth First Search](https://courses.csail.mit.edu/6.006/spring11/rec/rec12.pdf)
@@ -156,3 +195,8 @@ Prin urmare, se înțelege (sper eu) de ce folosim MiniMax ca și algoritm, mai 
 [C code for Minimax applied to Tic-Tac-Toe](https://www.geeksforgeeks.org/minimax-algorithm-in-game-theory-set-3-tic-tac-toe-ai-finding-optimal-move/)
 
 [Tic-Tac-Toe - Understanding the Minimax Algorithm](https://www.neverstopbuilding.com/blog/2013/12/13/tic-tac-toe-understanding-the-minimax-algorithm13)
+
+
+[Java Graphics Tutorial.
+Case Study on Tic-Tac-Toe Part 2: With AI.
+](https://www.ntu.edu.sg/home/ehchua/programming/java/JavaGame_TicTacToe_AI.html)
