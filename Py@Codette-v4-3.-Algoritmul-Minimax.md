@@ -118,6 +118,25 @@ MAX-VALUE(s)
 
 ---
 
+### Riscul Minimax
+Problema atunci când folosim Minimax ar putea să fie o explozie de stări. Cu asta ne-am confrunta la un șah, dar pentru X&0 nu este o problemă așa mare dimensiunea spațiului stărilor. Chiar dacă ar fi, există o metodă îmbunătățită de Mini-Max, Alpa-Beta-Prunning (despre care vom vorbi în continuare), în care tăiem din start ramurile arborelui care se dovedesc a nu duce la câștig.
+
+Haideți să vedem ce zic numerele despre grija exploziei de stări:
+- Să presupunem: Computer-ul este primul => **9 mutări posibile** pt el
+- Apoi trebuie să simuleze câte o mutare posibilă a omului pentru fiecare mutare a sa. => **8 mutări**
+- Apoi trece înapoi la a fi computer => **7 mutări rămase**
+  **…**
+    => **9! = 362.880** **mutări de evaluat** de către computer **inițial**.
+
+- Apoi la a doua mutare vom avea =>  **7! = 5,040 states**
+
+Dacă **jocul durează până mai avem o singură mutare** disponibilă pentru computer
+=> 9! + 7! + 5! + 3! + 1! = 368,047 total states
+
+Poate părea mult, dar să luăm ca termen de comparație ce se întâmplă la șah, unde avem aproximativ 10^154 stări în arbore.
+
+Prin urmare, se înțelege (sper eu) de ce folosim MiniMax ca și algoritm, mai ales pentru că este destul de fezabil să căutăm prin Game Tree în cazul MiniMax. 
+
 
 ## Referințe
 [Breadth First Search and Depth First Search](https://courses.csail.mit.edu/6.006/spring11/rec/rec12.pdf)
