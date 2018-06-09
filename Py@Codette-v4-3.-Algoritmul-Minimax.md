@@ -55,6 +55,10 @@ Detalii de implementare:
 - Ne trebuie două funcții care să **verifice finalizarea jocului**:
   - **check_win**: caută configurații câștigătoare pe tablă "3 in a row".
   - **check_tie**: ne spune dacă nu mai există căsuțe disponibile.
+- Ca să **cuantificăm** valoarea fiecărei stări considerăm o **funcție de utilitate** U:State->R. Astfel, scopul nostru va fi să **maximizăm această utilitate** pentru noi, în timp ce oponentul va încerca minimizarea ei:
+  - 10: câștig
+  - (-10): pierdem
+  - 0: egal
 
 Mai jos avem o exemplificare vizuală despre cum funcționează Minimax, în context de X&0.
 ![Minimax aplicat pe X&0](https://github.com/codettero/Py-Codette/blob/master/Py4_Artificial_Intelligence/wiki_images/Tic-Tac-Toe_Minimax.png)
@@ -65,6 +69,51 @@ Mai jos avem o exemplificare vizuală despre cum funcționează Minimax, în con
 
     De reținut că în cazul Minimax la X&0, vorbim de recursivitate și vorbim de propagarea înapoi dinspre frunze spre rădăcină a utilității stărilor. 
     Prin urmare, trebuie ajuns într-o stare terminală ca să putem vorbi despre a cunoaște utilitățile stărilor ce au precedat-o pe un subarbore dat.
+
+
+---
+
+Aici vedem desfășurarea jocului dintr-o stare dată. Cum știe bot-ul că o să piardă / facă egal dacă mută așa încât să ajungă în starea 8.? Păi joacă pe rând până la final, pe toate scenariile posibile: odată ca el însuși, pe urmă din punctul de vedere al adversarului. Tot alternează așa, încercând să-și **maximizeze** recompensa când este **el însuși** (max) și să o **minimizeze**, când e **adversar** (min).
+
+Algoritmul pentru ce s-a discutat aici îl putem vedea în code listing-ul următor:
+
+~~~~
+MINIMAX(s)
+   For every a ∊ Actions(s)
+       if MIN-VALUE(RESULT(s, a)) > UTILITY(RESULT(s, best))
+           best = a
+
+   return best
+~~~~
+
+~~~~
+MIN-VALUE(s)
+   If GAME-OVER(s)
+       return UTILITY(s)
+   For every a ∊ Actions(s)
+       sim-utility = MAX-VALUE(RESULT(s, a))
+       if sim-utility < worst
+           worst = sim-utility
+   return worst
+~~~~
+
+~~~~
+MAX-VALUE(s)
+   If GAME-OVER(s)
+       return UTILITY(s)
+   For every a ∊ Actions(s)
+       sim-utility = MIN-VALUE(RESULT(s, a))
+       if sim-utility > best
+           best = sim-utility
+   return best
+~~~~
+
+---
+
+**Note despre rulare:**
+- Timp de rulare: **O(b<sup>n</sup>)**, unde b ne dă nr maxim de mutări valide la un rând, iar n este adâncimea maximă a arborelui. 
+
+- Acest AI va juca într-un fel în care presupune că adversarul lui este rațional și că va încerca doar mutări optimale. Lucru care, dacă nu e adevărat, nu ne va afecta cu nimic, dimpotrivă, înfrângerea adversarului se va întâmpla mai repede.
 
 
 ---
@@ -80,3 +129,11 @@ Mai jos avem o exemplificare vizuală despre cum funcționează Minimax, în con
 [Introduction to Minimax Algorithm](http://www.baeldung.com/java-minimax-algorithm)
 
 [How to make your Tic Tac Toe game unbeatable by using the minimax algorithm](https://medium.freecodecamp.org/how-to-make-your-tic-tac-toe-game-unbeatable-by-using-the-minimax-algorithm-9d690bad4b3)
+
+[Building an AI algorithm for the Tic-Tac-Toe challenge](https://medium.freecodecamp.org/building-an-ai-algorithm-for-the-tic-tac-toe-challenge-29d4d5adee07)
+
+[Building an AI algorithm for the Tic-Tac-Toe challenge (video)](https://www.youtube.com/watch?v=6kFKnB6JtcY) 
+
+[C code for Minimax applied to Tic-Tac-Toe](https://www.geeksforgeeks.org/minimax-algorithm-in-game-theory-set-3-tic-tac-toe-ai-finding-optimal-move/)
+
+[Tic-Tac-Toe - Understanding the Minimax Algorithm](https://www.neverstopbuilding.com/blog/2013/12/13/tic-tac-toe-understanding-the-minimax-algorithm13)
