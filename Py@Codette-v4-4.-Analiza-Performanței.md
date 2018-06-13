@@ -1,7 +1,7 @@
 # Analiza Performanței în Machine Learning
 
 În cadrul acestui workshop o să avem de-a face și cu o parte de Machine Learning.
-Aici vom lua contact cu partea de clasificare, folosind două metode consacrate în zona de ML. Este vorba despre SVM (Support Vector Machines) și Logistic Regression (LR). Aceste tehnici de clasificare vor fi aplicate atât pe problema detecției cancerului mamar, cât și pe o problemă clasică de Natural Language Processing: spam detection.
+Aici vom lua contact cu partea de clasificare, folosind două metode consacrate în zona de ML. Este vorba despre SVM (Support Vector Machines) și Logistic Regression (LR). Aceste tehnici de clasificare vor fi aplicate atât pe problema detecției cancerului mamar, cât și pe o problemă clasică de Natural Language Processing: stotalpam detection.
 
 În clasificare, indiferent de algoritmul folosit, vom avea întotdeauna un set de date pe care-l vom sparge în **set de training** și **set de test**. Setul inițial de date, din moment ce vorbim despre învățare supervizată aici, o să aibă un **label** (clasa căreia aparține exemplul curent) și o listă de features. 
 
@@ -14,15 +14,16 @@ De exemplu, în cazul setului de date pentru detecția cancerului la sân, vom a
 Scopul final este ca în urma antrenării unui model să fim în stare să distingem cât mai bine între clasele disponibile. Adică să fi învățat cele mai reprezentative atribute posibile și care diferențiază cele două (sau mai multe) clase. Întrebarea este cum pot spune cât de bune sunt rezultatele obținute și cum știu ce probleme are modelul meu și ce s-ar putea îmbunătăți la el?
 Fix despre asta o să vorbim noi aici: metricile și graficele care ne permit să evaluăm performanța unui model. 
 
-## 1. Acuratețe
+## 1. Acuratețea
 
-Număr de predicții corecte din nr total de predicții.
+Reprezintă numărul de predicții corecte din numărul total de predicții. 
+Trebuie să ținem cont aici de faptul că acuratețea nu ne va da întotdeauna performanța reală a modelului construit. Un exemplu în acest sens este situația în care am avea de-a face cu un set de date foarte ne-echilibrat. De pildă, în setul de date pentru spam detection, să zicem că am avea 90% din samples etichetate ca fiind 'ham' și restul de 10% 'spam'. Este clar că modelul nostru se va descurca foarte bine să detecteze orice nu este spam, dar s-ar putea ca pe mine să mă intereseze operația fix inversă. Iar acuratețea nu-mi va spune prea multe despre asta, pentru că majoritatea exemplelor din setul de test or să fie 'ham' și o să am acuratețe bună la test. 
 
 ## 2. F1-Score
 
 Media armonică dintre precizie și recall: 2 (precision recall) / (precision + recall).
 
-Acesta se uită atât la exemplele pozitive cât și la cele negative din dataset. Deci ne dă o încredere mai mare în performanță dacă avem de-a face cu un dataset neechilibrat (asemeni AUC ROC).
+Acesta se uită atât la exemplele pozitive cât și la cele negative din dataset. Deci ne dă o încredere mai mare în performanță dacă avem de-a face cu un dataset neechilibrat (asemeni AUC ROC, vezi mai jos).
 
 ## 3. Curbă de Învățare
 
