@@ -16,7 +16,7 @@ Fix despre asta o să vorbim noi aici: metricile și graficele care ne permit s�
 
 ## 1. Acuratețea
 
-Reprezintă numărul de predicții corecte din numărul total de predicții. 
+Reprezintă **numărul de predicții corecte din numărul total de predicții**. 
 Trebuie să ținem cont aici de faptul că acuratețea nu ne va da întotdeauna performanța reală a modelului construit. Un exemplu în acest sens este situația în care am avea de-a face cu un set de date foarte ne-echilibrat. De pildă, în setul de date pentru spam detection, să zicem că am avea 90% din samples etichetate ca fiind 'ham' și restul de 10% 'spam'. Este clar că modelul nostru se va descurca foarte bine să detecteze orice nu este spam, dar s-ar putea ca pe mine să mă intereseze operația fix inversă. Iar acuratețea nu-mi va spune prea multe despre asta, pentru că majoritatea exemplelor din setul de test or să fie 'ham' și o să am acuratețe bună la test. 
 
 ## 2. F1-Score
