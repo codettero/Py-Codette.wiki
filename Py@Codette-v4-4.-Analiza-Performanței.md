@@ -27,16 +27,22 @@ Acesta se uită atât la exemplele pozitive cât și la cele negative din datase
 
 ## 3. Curbă de Învățare
 
-Curba de învățare ne spune cât de bine s-a descurcat modelul în faza de training. Sau, altfel spus, cât de bine a învățat acesta.
+Curba de învățare ne spune **cât de bine s-a descurcat modelul în faza de training**. Sau, altfel spus, cât de bine a învățat acesta.
+
+Aici o să obținem indicii despre posibilitate overfitting-ului - cu alte cuvinte, clasificatorul meu s-ar putea să fi învățat foarte bine să distingă între spam/ham pe setul de training, dar când o să-i arăt un mail nou, din afara acestuia, să nu fie capabil să clasifice corect.
+
+În caz de overfitting, cea mai bună soluție dacă avm posibilitatea asta, este să adăugăm mai multe exemple în setul de date. Eventual să încercăm și o diversificare a acestuia.
 
 ## 4. Raport de Clasificare
 
 Ne arată următoarele valori, pentru fiecare clasă (în cazul nostru SPAM/HAM):
 
-    precizie = tp / (tp + fp). Adică numărul de true positives (exemple clasificate corect ca aparținând clasei 1) din câte positive a clasificat de fapt modelul. Ne zice de fapt puterea de predicție a sample-urilor pozitive.
-    recall: = tp / (tp + fn). Adică câte am clasificat drept pozitive din câte pozitive erau de fapt.
-    f1-score: vezi mai sus.
-    suport: câte sample-uri avem pe care s-a calculat respectivul scor.
+    **precizie** = tp / (tp + fp). 
+    Sau numărul de true positives (exemple clasificate corect ca aparținând clasei 1) din câte positive a clasificat de fapt modelul. 
+    Ne zice de fapt puterea de predicție a sample-urilor pozitive.
+    **recall** = tp / (tp + fn). Adică câte am clasificat drept pozitive din câte pozitive erau de fapt.
+    **f1-score**: vezi mai sus.
+    **suport**: câte sample-uri avem pe care s-a calculat respectivul scor.
 
 ## 5. AUC ROC
 
