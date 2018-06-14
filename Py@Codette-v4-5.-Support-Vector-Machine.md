@@ -1,0 +1,41 @@
+# Support Vector Machine (SVM)
+
+SVM este un algoritm de învățare automată pe care-l putem folosi atât în probleme de **regresie** cât și în probleme de **clasificare**, cu mențiunea că **învățarea** se face într-o manieră **supervizată**. Cu alte cuvinte, algoritmul trebuie să știe în faza de training atributele și etichetele pe care ne așteptăm să le avem atașate lor (de către algoritm la finalul procesului de învățare).
+
+Ideea centrală a SVM este găsirea unui hiperplan care să separe exemplele din setul de date în două clase. Prin urmare, SVM în forma sa clasică este mai degrabă (și mai natural) potrivit pentru probleme binare. Dacă luăm exemplul practic pe care o să lucrăm noi la workshop, cele două clase sunt diagnosticul "M/B" (Malign/Benign). Punctele noastre sunt de fapt exemplele din setul de date, ale căror "coordonate" putem considera că sunt atributele cu care au venit (în cazul breast cancer: textură, dimensiuni, etc.).
+
+Să aruncăm o privire la imaginea de mai jos, preluată de [aici](https://www.kdnuggets.com/2016/07/support-vector-machines-simple-explanation.html):
+
+<img align="left" src="https://66.media.tumblr.com/ff709fe1c77091952fb3e3e6af91e302/tumblr_inline_o9aa8dYRkB1u37g00_540.png">
+
+### **Support Vectors**
+
+Acestea sunt punctele cele mai apropiate de hiperplanul ce separă cele două clase. Dacă ștergem punctele astea, se va modifica și poziția hiperplanului și separarea generală a celor două clase. De aceea vectorii suport sunt elemente critice din SVM. Și tot de asta au propriul lor nume fancy care dă 2/3 din numele algoritmului.
+
+### **Hiperplan**
+
+Putem să vedem un hiperplan ca pe o **linie ce separă cele două clase** de care vorbeam mai sus. O mențiune aici ar fi că hiperplanul este o linie atâta vreme cât vorbim de un spațiu bi-dimensional al feature-urilor. În exemplul nostru cu "Breast Cancer Detection" vorbim de 30 de features. Prin urmare un **feature** este o **dimensiune** în SVM, iar numărul feature-urilor ne dă dimensionalitatea spațiului problemei.
+
+Revenind la hiperplan: cu cât un punct este mai departe de acesta, cu atât avem o încredere mai mare că el a fost clasificat corect. Așa ajungem să formulăm **scopurile** din SVM: 
+  - vrem ca punctele noastre să fie cât mai departe de margine
+  - și să fie totuși de partea corectă a marginii.
+ 
+Problema: cum găsim acest hiperplan? Sau, altfel spus, cum facem această separare a celor doua clase?
+Aici apare conceptul de **margine** - distanța dintre hiperplan și punctul (din oricare dintre cele două seturi de date) cel mai apropiat de acesta.
+
+Soluția: **maximizarea marginii**.
+
+O ilustrare mai grafică a conceptului de margine, putem să vedem în imaginea de mai jos (stânga), preluată de [aici](https://www.kdnuggets.com/2016/07/support-vector-machines-simple-explanation.html):
+
+<img align="left" width=450 src="https://66.media.tumblr.com/7f12391977435370c1ddf4945dca0575/tumblr_inline_o9aa9nH3WQ1u37g00_540.png">
+
+<img align="right" width=450 src="https://78.media.tumblr.com/3255318dc54b8cc9227d3f43c535a1b5/tumblr_inline_o9aaafOy3F1u37g00_540.png">
+
+Oricât de simplă ar putea să pară treaba asta cu maximizarea marginii, ne putem uita în imaginea de mai sus (dreapta) să vedem un caz unde lucrurile o iau razna și nu prea mai știm cum să alegem hiperplanul.
+
+Este vorba aici despre proprietatea de "separabilitate lineară" a punctelor din plan. Adică dacă există linia aia pe care pot să o trag și să delimiteze cele două clase cât mai bine. Dar oare dacă nu există o linie care să facă acea delimitare... nu putem să facem asta cu un plan? Și exact asta facem: ne mutăm în 3D cu problema noastră (formal: într-un spațiu cu mai multe dimensiuni decât cel inițial). Tehnica asta se numește kerneling și este ca și cum ai ridica în aer o foaie cu mingi care stătea pe podea adineauri. Putem arunca o privire la imaginea de mai jos ca să  înțelegem mai bine cum functionează treaba asta:
+
+<img align="left" src="https://66.media.tumblr.com/9bffea56372d28d2a30f80557451e824/tumblr_inline_o9aabehtqP1u37g00_540.png">
+
+## Referințe
+[Support Vector Machine - A Simple Explanation](https://www.kdnuggets.com/2016/07/support-vector-machines-simple-explanation.html)
