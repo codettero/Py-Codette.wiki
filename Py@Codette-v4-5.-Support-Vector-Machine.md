@@ -27,15 +27,45 @@ Soluția: **maximizarea marginii**.
 
 O ilustrare mai grafică a conceptului de margine, putem să vedem în imaginea de mai jos (stânga), preluată de [aici](https://www.kdnuggets.com/2016/07/support-vector-machines-simple-explanation.html):
 
-<img align="left" width=400 src="https://66.media.tumblr.com/7f12391977435370c1ddf4945dca0575/tumblr_inline_o9aa9nH3WQ1u37g00_540.png">
 
-<img align="right" width=400 src="https://78.media.tumblr.com/3255318dc54b8cc9227d3f43c535a1b5/tumblr_inline_o9aaafOy3F1u37g00_540.png">
+The concept of "margin" ilustrated             |  Non-linear separable data points
+:-------------------------:|:-------------------------:
+![](https://66.media.tumblr.com/7f12391977435370c1ddf4945dca0575/tumblr_inline_o9aa9nH3WQ1u37g00_540.png)  |  ![](https://78.media.tumblr.com/3255318dc54b8cc9227d3f43c535a1b5/tumblr_inline_o9aaafOy3F1u37g00_540.png)
+
 
 Oricât de simplă ar putea să pară treaba asta cu maximizarea marginii, ne putem uita în imaginea de mai sus (dreapta) să vedem un caz unde lucrurile o iau razna și nu prea mai știm cum să alegem hiperplanul.
 
-Este vorba aici despre proprietatea de "separabilitate lineară" a punctelor din plan. Adică dacă există linia aia pe care pot să o trag și să delimiteze cele două clase cât mai bine. Dar oare dacă nu există o linie care să facă acea delimitare... nu putem să facem asta cu un plan? Și exact asta facem: ne mutăm în 3D cu problema noastră (formal: într-un spațiu cu mai multe dimensiuni decât cel inițial). Tehnica asta se numește kerneling și este ca și cum ai ridica în aer o foaie cu mingi care stătea pe podea adineauri. Putem arunca o privire la imaginea de mai jos ca să  înțelegem mai bine cum functionează treaba asta:
-
 <img align="left" src="https://66.media.tumblr.com/9bffea56372d28d2a30f80557451e824/tumblr_inline_o9aabehtqP1u37g00_540.png">
+
+Este vorba aici despre proprietatea de "separabilitate lineară" a punctelor din plan. Adică dacă există linia aia pe care pot să o trag și să delimiteze cele două clase cât mai bine. Dar oare dacă nu există o linie care să facă acea delimitare... nu putem să facem asta cu un plan? Și exact asta facem: ne mutăm în 3D cu problema noastră (formal: într-un spațiu cu mai multe dimensiuni decât cel inițial). Tehnica asta se numește kerneling și este ca și cum ai ridica în aer o foaie cu mingi care stătea pe podea adineauri. Putem arunca o privire la imaginea alăturată ca să  înțelegem mai bine cum functionează treaba asta.
+
+### SVM Pro/Contra și Utilizări
+
+**Avantaje**
+  - Acuratețe bună în general.
+  - Merge destul de bine pe seturi de date mici (dar mai "curate").
+
+**Dezavantaje**
+  - Dacă setul de training este mare, s-ar putea să dureze extrem de mult antrenarea.
+  - Dacă am zgomot în setuld e date și clase ce se suprapun, nu este o idee prea bună să folosesc SVM.
+
+**Utilizări**
+ 
+În general vorbim de task-uri de clasificare de text:
+  - category assignment (dignostic-ul de breast cancer de care ziceam mai devreme)
+  - spam detection
+  - analiza sentimentelor 
+
+It is also commonly used for image recognition challenges, performing particularly well in aspect-based recognition and color-based classification. SVM also plays a vital role in many areas of handwritten digit recognition, such as postal automation services.
+
+**Notă**
+Această introducere în SVM a fost una foarte high-level. După cum ați putut vedea nu am intrat în formule și detalii prea multe. Dacă vreți ceva mai didactic de atât, căutați pe internet tutoriale din care să vedeți și formulele și calulele ce se folosesc/fac de fapt și care dau această funcționalitate a SVM.
 
 ## Referințe
 [Support Vector Machine - A Simple Explanation](https://www.kdnuggets.com/2016/07/support-vector-machines-simple-explanation.html)
+
+[An Introduction to Support Vector Machines](https://monkeylearn.com/blog/introduction-to-support-vector-machines-svm/)
+
+[Support Vector Machine (SVM) - Tutorial](https://blog.statsbot.co/support-vector-machines-tutorial-c1618e635e93)
+
+[Understanding Support Vector Machine algorithm from examples (along with code)](https://www.analyticsvidhya.com/blog/2017/09/understaing-support-vector-machine-example-code/)
