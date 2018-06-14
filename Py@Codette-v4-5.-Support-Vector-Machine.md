@@ -23,7 +23,7 @@ Revenind la hiperplan: cu cât un punct este mai departe de acesta, cu atât ave
 Problema: cum găsim acest hiperplan? Sau, altfel spus, cum facem această separare a celor doua clase?
 Aici apare conceptul de **margine** - distanța dintre hiperplan și punctul (din oricare dintre cele două seturi de date) cel mai apropiat de acesta.
 
-Soluția: **maximizarea marginii**.
+Soluția: **maximizarea marginii** - asta ne garantează **robustețea** soluției. Cu cât marginea este mai îngustă, cu atât cresc șansele de clasificare greșită a unor exemple. Foarte important de reținut este că maximizarea marginii se face după ce am ales hiperplanul care clasifică exemplele curente corect.
 
 O ilustrare mai grafică a conceptului de margine, putem să vedem în imaginea de mai jos (stânga), preluată de [aici](https://www.kdnuggets.com/2016/07/support-vector-machines-simple-explanation.html):
 
@@ -38,6 +38,23 @@ Oricât de simplă ar putea să pară treaba asta cu maximizarea marginii, ne pu
 <img align="left" src="https://66.media.tumblr.com/9bffea56372d28d2a30f80557451e824/tumblr_inline_o9aabehtqP1u37g00_540.png">
 
 Este vorba aici despre proprietatea de "separabilitate lineară" a punctelor din plan. Adică dacă există linia aia pe care pot să o trag și să delimiteze cele două clase cât mai bine. Dar oare dacă nu există o linie care să facă acea delimitare... nu putem să facem asta cu un plan? Și exact asta facem: ne mutăm în 3D cu problema noastră (formal: într-un spațiu cu mai multe dimensiuni decât cel inițial). Tehnica asta se numește kerneling și este ca și cum ai ridica în aer o foaie cu mingi care stătea pe podea adineauri. Putem arunca o privire la imaginea alăturată ca să  înțelegem mai bine cum functionează treaba asta.
+
+### Outliers
+Acestea sunt punctele care deși aparțin unei clase, prin feature-urile pe care le au, vom tinde să le așezăm mai degrabă în partea de plan a celeilalte clase.
+
+SVM poate să ignore aceste extremități și să-și facă treaba cu restul punctelor ce se pot clasifica ok.
+
+### Implementare
+
+În sklearn avem vreo două implementări pentru SVM:
+
+    sklearn.svm.SVC(C=1.0, kernel='rbf', degree=3, gamma=0.0, coef0=0.0, shrinking=True, probability=False,tol=0.001, cache_size=200, class_weight=None, verbose=False, max_iter=-1, random_state=None)
+
+    sklearn.svm.LinearSVC(penalty=’l2’, loss=’squared_hinge’, dual=True, tol=0.0001, C=1.0, multi_class=’ovr’, fit_intercept=True, intercept_scaling=1, class_weight=None, verbose=0, random_state=None, max_iter=1000)
+
+Mai multe despre parametrii și metodele SVC, găsiți [aici](http://scikit-learn.org/stable/modules/generated/sklearn.svm.SVC.html), iar despre LinearSVC [aici](http://scikit-learn.org/stable/modules/generated/sklearn.svm.LinearSVC.html). 
+
+În general o să alegem LinearSVC dacă avem un set de date foarte mare, pentru că acesta converge direct proporțional cu volumul setului de date.
 
 ### SVM Pro/Contra și Utilizări
 
@@ -69,3 +86,5 @@ Această introducere în SVM a fost una foarte high-level. După cum ați putut 
 [Support Vector Machine (SVM) - Tutorial](https://blog.statsbot.co/support-vector-machines-tutorial-c1618e635e93)
 
 [Understanding Support Vector Machine algorithm from examples (along with code)](https://www.analyticsvidhya.com/blog/2017/09/understaing-support-vector-machine-example-code/)
+
+[Linear SVC vs SVC](https://stackoverflow.com/questions/35076586/linearsvc-vs-svckernel-linear-conflicting-arguments)
