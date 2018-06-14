@@ -27,9 +27,9 @@ Soluția: **maximizarea marginii**.
 
 O ilustrare mai grafică a conceptului de margine, putem să vedem în imaginea de mai jos (stânga), preluată de [aici](https://www.kdnuggets.com/2016/07/support-vector-machines-simple-explanation.html):
 
-<img align="left" width=450 src="https://66.media.tumblr.com/7f12391977435370c1ddf4945dca0575/tumblr_inline_o9aa9nH3WQ1u37g00_540.png">
+<img align="left" width=400 src="https://66.media.tumblr.com/7f12391977435370c1ddf4945dca0575/tumblr_inline_o9aa9nH3WQ1u37g00_540.png">
 
-<img align="right" width=450 src="https://78.media.tumblr.com/3255318dc54b8cc9227d3f43c535a1b5/tumblr_inline_o9aaafOy3F1u37g00_540.png">
+<img align="right" width=400 src="https://78.media.tumblr.com/3255318dc54b8cc9227d3f43c535a1b5/tumblr_inline_o9aaafOy3F1u37g00_540.png">
 
 Oricât de simplă ar putea să pară treaba asta cu maximizarea marginii, ne putem uita în imaginea de mai sus (dreapta) să vedem un caz unde lucrurile o iau razna și nu prea mai știm cum să alegem hiperplanul.
 
