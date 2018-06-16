@@ -19,8 +19,7 @@ Formula după care calculăm sigmoida este:
 
 Aici e este baza logaritmului natural  (numărul lui Euler) iar value este valoarea pe care vrei tu de fapt să o transformi. Ce vedem noi alături este un grafic al intervalului [-5, 5], trecut prin sigmoidă și mapat în [0, 1].
 
-Variabilele de input (x) sunt combinate liniar folosind weights  (coeficienți) pentru a prezice valoarea de output (y). Diferența dintre Regresia Logistică și Regresia Liniară este că 
-Un exemplu de ecuație din LR, putem să vedem mai jos:
+Variabilele de input (x) sunt combinate liniar folosind weights  (coeficienți) pentru a prezice valoarea de output (y). Un exemplu de ecuație din LR, putem să vedem mai jos:
 
 **y = e^(b0 + b1*x) / (1 + e^(b0 + b1*x))**
 
