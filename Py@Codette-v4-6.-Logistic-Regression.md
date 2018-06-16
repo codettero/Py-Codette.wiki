@@ -142,6 +142,6 @@ TRISS : Trauma & Injury Severity Score, folosit pentru predicția mortalității
 [Guide to Logistic Regression](http://www.dataschool.io/guide-to-logistic-regression/)
 
 [Logistic Regression Tutorial for Machine Learning 2](https://machinelearningmastery.com/logistic-regression-for-machine-learning/)
-
+[Machine Learning Part 3 : Logistic Regression](https://towardsdatascience.com/machine-learning-part-3-logistics-regression-9d890928680f)
 
 
