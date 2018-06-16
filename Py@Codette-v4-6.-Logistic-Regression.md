@@ -1,13 +1,13 @@
 # Logistic Regression
 
-Regresia Logistică este o metodă preluată din statistică, pe care o avem printre primele aleger atunci când vine vorba de clasificarea binară a unor date. Un exemplu clasic și cu care "o să ne jucăm la workshop" este cel al detecției de spam. Evident că asta e o problemă de clasificare binară (este/nu este spam sau, altfel pusă problema: este spam sau este ham).
+Regresia Logistică este o metodă preluată din statistică, pe care o avem printre primele alegeri atunci când vine vorba de clasificarea binară a unor date. Un exemplu clasic și cu care "o să ne jucăm la workshop" este cel al detecției de spam. Evident că asta e o problemă de clasificare binară (este/nu este spam sau, altfel pusă problema: este spam sau este ham).
 Așa că o să intrăm într-o prezentare high-level a acestei metode (LR pe scurt), căci noi ne vom folosi de implementarea ei din bilbioteci, prin urmare nu este impus, beginneri fiind, să mergem așa departe cu interpretările într-un workshop de 6 ore.
 
 Vom mai posta materiale mai detaliate despre asta, post-workshop.
 
 ## Funcția Logistică
 
-De matematică nu avem cum să scăpăm în întregime. Doar... hei! Vorbim despre o metodă din Machine Learning, ce a fost preluată din zona de statistică. Iar inima LR pulsează matematică; mai precis, funcția asta despre care vorbim acum și a cărei imagini o aveți mai jos:
+De matematică nu avem cum să scăpăm în întregime. Doar... hei! Vorbim despre o metodă din Machine Learning, ce a fost preluată din zona de statistică. Iar inima LR pulsează matematică; mai precis, funcția asta despre care vorbim acum și a cărei imagine o aveți mai jos:
 
 <img align=left src="https://3qeqpr26caki16dnhd19sv6by6v-wpengine.netdna-ssl.com/wp-content/uploads/2016/03/Logistic-Function.png"> 
 
@@ -75,9 +75,46 @@ Ce face de fapt maximum likelihood pentru LR?
 
 Nu intrăm în matematica pentru maximum likelihood. Este de ajuns să știm că ea face minimizarea erorii din partea de predicție.
 
+## Predicții în Machine Learning folosind Logistic Regression
+
+Așa cum am văzut mai sus, în LR este vorba de ecuație și de niște calcule pe care le facem ca să obținem un rezultat. Nimic fancy. Doar este rezolvată o ecuație pentru a ajunge la rezultat.
+
+Să luăm exemplul 'spam detection' și să vedem o explicație high-level despre cum se întâmplă predicția.
+Să zicem că am învățat până acum coeficienții b0 = -100 și b1 = 0.6. Și să zicem că ne interesează să prezicem șansa de a fi vorba de ham, dat fiind cuvântul 'sales' reprezentat numeric drept 150.
+
+Vrem să calculăm probabilitatea ca acest mail să fie 'ham', dat fiind cuvântul 'sales'->150.
+
+y = e^(b0 + b1*X) / (1 + e^(b0 + b1*X))
+
+y = exp(-100 + 0.6*150) / (1 + EXP(-100 + 0.6*X))
+
+y = 0.0000453978687
+
+Sau o probabilitate de aproape zero ca mail-ul să fie 'ham'.
+În practică putem să folosim și direct această probabilitate. În cazul acesta, pentru că vorbim de clasificare și ne așteptăm ca algortimul folosit să ne zică mai curând un răspuns clar (aka 1 pentru clasa căreia aparține sample-ul curent și 0 pentru celelalte clase posibile), ca trebui să prelucrăm puțin rezultatul:
+  - 0 dacă p(ham) < 0.5
+  - 1 dacă p(ham) >= 0.5
+
+Acum că știm cum se fac predicțiile folosind LR, să vedem cum trebuie să ne pregătim datele pentru a maximiza rezultatele din faza de training/test.
+
+## Pregătirea datelor
+
+Există câteva reguli de pregătire a datelor care sunt formale și de multe ori ajută la creșterea performanței clasificatorului, dar nu este musai să se întâmple așa. Și la urma urmei, dacă nu lucrezi la un paper sau proiect de research unde te-ar interesa mai degrabă interpretarea formală a rezultatelor, ci vrei să ai o performanță bună a modelului și atât, s-ar putea să fie o idee mai bună să sari peste câțiva pași din pregătirea datelor.
+
+Câteva considerații peste care trebuie totuși să aruncăm un ochi atunci când vorbim de LR:
+
+  - **Output Binar**: LR este făcută pentru clasificare binară, și așa cum am menționat și mai sus, ea ne dă probabilitatea de a avea clasa default ca label, date fiind atributele (features) curente. Acest output fiind din mulțimea {0, 1}.
+
+  - **Eliminarea Zgomotului**: LR presupune că nu există erori în variabilele de output pe care i le dăm noi în setul de training. Spre deosebire de SVM, LR nu este potrivit pentru seturile de date cu outliers. Deci pe aceștia o să trebuiască să-i eliminăm în această etapă de "curățare" a setului de training.
+
+  - **Distribuție Gausiană**: LR este un algoritm liniar (cu o transformare ne-liniară efectuată asupra output-ului). Deci el presupune o relație liniară între input-uri și output. Cel mai bine este să încercăm să transformăm setul de date așa încât să exprimăm relația asta.
+
+  - **Eliminarea Input-urilor Corelate**: LR o să dea overfitting (adică o să învețe foarte bine potrivirea unor features la output-uri și n-o să fie în stare să se descurce prea bine pe date noi, pe care nu le-a ami văzut). O idee tot pentru partea de pregătire a datelor este să calculăm cât de corelate sunt input-urile (pe perechi), și să le eliminăm pe acelea foarte corelate. Problema pe care încercăm să o mai fixăm aici este și una de convergență. Este posibil ca acel proces de estimare a coeficienților (maximum likelihood) să nu conveargă niciodată. Pe lângă corelare, o cauză pentru asta ar putea să fie și sparsitatea datelor (ex. dacă am muuuuult mai mult ham decât spam).
+
 ## Referințe
 [Logistic Regression Tutorial for Machine Learning](https://machinelearningmastery.com/logistic-regression-tutorial-for-machine-learning/)
 
 [Guide to Logistic Regression](http://www.dataschool.io/guide-to-logistic-regression/)
 
-[Logistic Regression for Machine Learning](https://machinelearningmastery.com/logistic-regression-for-machine-learning/)
+[Logistic Regression Tutorial for Machine Learning 2](https://machinelearningmastery.com/logistic-regression-for-machine-learning/)
+
